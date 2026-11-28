@@ -1,0 +1,52 @@
+{
+  "site": {
+    "name": "Hikaru Yamada",
+    "subtitle": "Saxophonist / Composer / Producer",
+    "contact": "",
+    "links": [],
+    "photo": "assets/portrait.jpg",
+    "photoCredit": "Photo © 齊藤聡",
+    "bio": {
+      "en": "Hikaru Yamada is a Tokyo-based saxophonist, composer and producer. His work includes jazz, improvisation, sampling-based pop and music production. He leads hikaru yamada and the librarians and founded OPAC LABEL in 2024.",
+      "ja": "東京を拠点に活動するサックス奏者、作曲家、プロデューサー。ジャズ、即興演奏、サンプリングを用いたポップス、音楽制作などに取り組む。hikaru yamada and the librariansを主宰し、2024年にOPAC LABELを設立。"
+    }
+  },
+  "releases": [
+    {
+      "id": "blank-in-our-spirits-2025",
+      "title": "Blank In Our Spirits",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2025",
+      "label": "Cudighi Records",
+      "format": "Digital / Cassette",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "Fourth album. Released October 10, 2025.",
+        "ja": "4作目のアルバム。2025年10月10日発売。"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": "librarians",
+      "name": "hikaru yamada and the librarians",
+      "description": {
+        "en": "A music project drawing on sampling-based pop and jazz.",
+        "ja": "サンプリング・ポップとジャズを横断する音楽プロジェクト。"
+      },
+      "url": ""
+    },
+    {
+      "id": "opac",
+      "name": "OPAC LABEL",
+      "description": {
+        "en": "An independent record label established in 2024.",
+        "ja": "2024年に設立したインディペンデント・レーベル。"
+      },
+      "url": ""
+    }
+  ],
+  "live": []
+}

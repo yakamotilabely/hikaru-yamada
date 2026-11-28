@@ -1,0 +1,55 @@
+(() => {
+'use strict';
+const page = document.body.dataset.page;
+let data;
+let lang = sessionStorage.getItem('hy-lang') === 'ja' ? 'ja' : 'en';
+const t = (en,ja) => lang === 'ja' ? ja : en;
+const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url = s => {try {let u = new URL(s,location.href); return ['https:','http:'].includes(u.protocol) ? u.href : '';}catch{return '';}};
+const image = s => {if(!s)return 'assets/cover-placeholder.svg'; if(/^assets\/[\w./-]+$/.test(s))return s; return url(s) || 'assets/cover-placeholder.svg';};
+const localized = v => typeof v === 'object' && v !== null ? (v[lang] || v.en || v.ja || '') : (v || '');
+const link = (u,label) => url(u) ? `<a href="${e(url(u))}" target="_blank" rel="noopener noreferrer">${e(label)}</a>` : '';
+function render(){
+  document.documentElement.lang=lang;
+  document.querySelector('#lang-en').setAttribute('aria-pressed',String(lang==='en'));
+  document.querySelector('#lang-ja').setAttribute('aria-pressed',String(lang==='ja'));
+  document.querySelectorAll('[data-nav]').forEach(x=>{x.removeAttribute('aria-current');if(x.dataset.nav===page)x.setAttribute('aria-current','page');});
+  document.querySelector('[data-nav="bio"]').textContent=t('Biography','略歴');
+  document.querySelector('[data-nav="discography"]').textContent=t('Discography','作品一覧');
+  document.querySelector('[data-nav="projects"]').textContent=t('Projects','プロジェクト');
+  document.querySelector('[data-nav="live"]').textContent=t('Live','ライブ');
+  const c=document.getElementById('content'),s=data.site||{};
+  if(page==='bio'){
+    c.innerHTML=`<figure class="portraitfigure"><img class="portrait" src="${e(image(s.photo))}" alt="Hikaru Yamada"><figcaption>${e(s.photoCredit||'')}</figcaption></figure>
+      <h2>${t('Biography','略歴')}</h2>
+      ${e(localized(s.bio)).split(/\n\n+/).map(x=>`<p>${x.replace(/\n/g,'<br>')}</p>`).join('')}
+      <div class="clear"></div><h2 id="contact" style="margin-top:35px">${t('Contact','お問い合わせ')}</h2>
+      ${s.contact?`<p><a href="mailto:${e(s.contact)}">${e(s.contact)}</a></p>`:`<p class="muted">${t('Contact details to be added.','連絡先は準備中です。')}</p>`}
+      ${(s.links||[]).map(x=>link(x.url,x.label)).filter(Boolean).join(' · ')}`;
+  } else if(page==='discography'){
+    c.innerHTML=`<h2>${t('Discography','作品一覧')}</h2><div class="filter" id="filters"></div><div id="releases"></div>`;
+    const categories=[['all',t('All','すべて')],['leader',t('Leader / Group','リーダー・グループ')],['sideman',t('Appearances','参加作品')],['production',t('Production','プロデュース')]];
+    let selected='all';
+    const f=document.getElementById('filters'),r=document.getElementById('releases');
+    function draw(){
+      f.innerHTML=categories.map(([key,label])=>`<button type="button" data-filter="${key}" class="${key===selected?'active':''}">${label}</button>`).join('');
+      const entries=(data.releases||[]).filter(x=>selected==='all'||x.category===selected).sort((a,b)=>Number(b.year||0)-Number(a.year||0));
+      r.innerHTML=entries.length ? entries.map(x=>`<article class="entry"><img src="${e(image(x.cover))}" alt="${e(x.title)} — cover" loading="lazy"><div><h3>${e(x.title)}</h3><p class="meta">${[x.artist,x.year,x.label,x.format].filter(Boolean).map(e).join(' · ')}</p>${localized(x.notes)?`<p>${e(localized(x.notes))}</p>`:''}${link(x.url,t('Listen / Details','試聴・詳細'))}</div></article>`).join('') : `<p class="muted">${t('No entries yet.','まだ登録がありません。')}</p>`;
+      f.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.filter;draw();}));
+    }
+    draw();
+  } else if(page==='projects'){
+    c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}</section>`).join('')}`;
+  } else if(page==='live'){
+    const live=(data.live||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+    c.innerHTML=`<h2>${t('Live','ライブ')}</h2>${live.length?live.map(x=>`<article class="project"><h3>${e(x.date)} — ${e(x.title)}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${link(x.url,t('Details','詳細'))}</article>`).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`}`;
+  }
+}
+function setLang(l){lang=l;sessionStorage.setItem('hy-lang',lang);render();}
+document.querySelector('#lang-en').onclick=()=>setLang('en');
+document.querySelector('#lang-ja').onclick=()=>setLang('ja');
+fetch('data.json',{cache:'no-store'})
+ .then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();})
+ .then(d=>{data=d;render();if(location.hash==='#contact')document.getElementById('contact')?.scrollIntoView();})
+ .catch(err=>document.getElementById('content').innerHTML=`<p class="error">${t('Could not load data.json. Open via a local server or published site (not file://).','data.jsonを読み込めませんでした。ローカルサーバーか公開サイトで開いてください。')} (${e(err.message)})</p>`);
+})();

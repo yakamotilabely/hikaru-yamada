@@ -1,0 +1,59 @@
+# Hikaru Yamada — Website + Website Manager
+
+公式サイト（公開用）と編集画面（管理用）のセットです。背景は白、テキスト主体のシンプルなデザインです。
+
+## 内容
+
+- `index.html` — Biography / Contact、プロフィール写真、写真クレジット
+- `discography.html` — 作品とジャケット（分類フィルター）
+- `projects.html` — プロジェクト一覧
+- `live.html` — ライブ一覧
+- `admin/index.html` — データ更新画面
+- `data.json` — すべてのテキスト・ディスコグラフィー等のデータ
+- `assets/portrait.jpg` — 提供されたプロフィール写真
+- `assets/cover-placeholder.svg` — ジャケット未登録用の仮画像
+
+初期情報は確認できた部分のみ。メールアドレス、Bandcamp等のURL、未提供ジャケットは空欄またはプレースホルダーです。
+
+## 公開方法（無料 GitHub Pages）
+
+1. https://github.com で無料アカウント作成。
+2. Public リポジトリを作成。例: `ユーザー名.github.io` とすると公開URLも `https://ユーザー名.github.io/` になります。別名のリポジトリなら `https://ユーザー名.github.io/リポジトリ名/` です。
+3. このフォルダ**内のファイルとフォルダ**をリポジトリのルートにアップロード（親フォルダ自体を入れない）。`.nojekyll` は隠しファイルなのでアップロード時に確認してください（なくても今回の構成は通常公開できます）。
+4. GitHubの **Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save** で公開します。
+5. 公開URLを開いて表示を確認。
+
+## 更新方法
+
+公開サイトの `https://公開URL/admin/` にアクセスします。
+
+1. Discography / Live / Projects / Biographyを編集し、「適用」を押します。
+2. 「保存・公開」タブへ移動。
+3. GitHubのユーザー名・リポジトリ名・ブランチ名・Fine-grained Personal Access Tokenを入力。
+4. 「GitHubに保存して公開」を押すと、未登録画像を先にアップロードしてから `data.json` を更新します。
+5. GitHub Pagesの更新処理が完了したら公式サイトへ反映されます。
+
+**トークン作成** GitHub Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token。対象リポジトリをこのサイトの1つだけに限定し、Repository permissions の **Contents: Read and write** を選択。トークンは誰にも共有せず、チャットにも送らないでください。管理画面はブラウザメモリ内でのみトークンを使用し、localStorageやリポジトリへ保存しません。公開サイトの管理画面を見られても、トークンなしには更新できません。共有端末では使用しないでください。
+
+**GitHubをまだ接続しない場合**：「JSONをダウンロード」で `data.json` を保存し、GitHubのリポジトリにある同名ファイルと交換できます。画像を追加した場合は「未公開画像を書き出す」で画像も別途保存し、`assets/` ディレクトリにアップロードしてください。JSON単体には画像の実体は含まれません。画像ファイルが複数ある場合、ブラウザによっては複数ダウンロードの許可が必要です。
+
+**注意** 更新画面から GitHubへ「公開」を押すと即時にコミットされるため、公開内容を事前に確認してください。GitHubの設定やAPIトークンがなければ直接更新はできません。公開サイトを編集可能にするため、管理者しか知りえないパスワードをソースコードへ埋め込むような方式は採用していません。
+
+## ローカルでの確認
+
+このサイトは `data.json` を JavaScript で読み込むため、`file://` でHTMLをダブルクリックするだけでは表示できないブラウザがあります。以下のいずれかで確認できます。
+
+```bash
+cd hikaru-yamada-official
+python3 -m http.server 8000
+```
+
+ブラウザで `http://localhost:8000/` と `http://localhost:8000/admin/` を開きます。
+
+## 写真
+
+提供された写真を加工せず掲載。キャプションは `Photo © 齊藤聡` と表示します。画像ファイルに直接クレジットを焼き込まず、HTMLのキャプションで表示する仕様です。
+
+## 技術
+
+サーバー処理なし。HTML/CSS/JavaScriptだけで動きます。GitHub API（Contentsエンドポイント）を使った画像/JSON更新機能は、GitHubで適切な権限のトークンを用意した場合に動作する設計です。実アカウントでの公開テストは行っていません。
