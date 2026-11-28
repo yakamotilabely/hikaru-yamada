@@ -13,18 +13,1523 @@
   },
   "releases": [
     {
+      "id": "release-001",
+      "title": "Interruption",
+      "artist": "Yoichi Hirai Group, Eiichi Hayashi",
+      "year": "2026",
+      "releaseDate": "2026",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_36336451.jpg",
+      "url": "https://www.discogs.com/release/36336451",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
       "id": "blank-in-our-spirits-2025",
       "title": "Blank In Our Spirits",
       "artist": "hikaru yamada and the librarians",
       "year": "2025",
+      "releaseDate": "2025-10-10",
       "label": "Cudighi Records",
       "format": "Digital / Cassette",
+      "category": "leader",
+      "cover": "assets/covers/custom_084.jpg",
+      "url": "https://cudighirecords.bandcamp.com/album/blank-in-our-spirits",
+      "notes": {
+        "en": "Fourth album. Released October 10, 2025.",
+        "ja": "4作目のアルバム。2025年10月10日発売。"
+      }
+    },
+    {
+      "id": "release-003",
+      "title": "golden veins",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2025",
+      "releaseDate": "2025-09-17",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/golden-veins",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-004",
+      "title": "Constantinople",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2025",
+      "releaseDate": "2025-09-10",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/constantinople",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-005",
+      "title": "微細",
+      "artist": "WORK",
+      "year": "2025",
+      "releaseDate": "2025-06-20",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-006",
+      "title": "live!",
+      "artist": "hikaru yamada and mcje",
+      "year": "2025",
+      "releaseDate": "2025-06-06",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_38604159.jpg",
+      "url": "https://local-visions.bandcamp.com/album/live",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-007",
+      "title": "Mita Koyama-cho",
+      "artist": "Tatsuro Murakami",
+      "year": "2025",
+      "releaseDate": "2025-05-23",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_3968627.jpg",
+      "url": "https://tatsuromurakami.bandcamp.com/album/mita-koyama-cho",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-008",
+      "title": "ナナビット 時差式 (Tsudio Studio cover)",
+      "artist": "Tsudio Studio",
+      "year": "2025",
+      "releaseDate": "2025-04-19",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-009",
+      "title": "The Near End, The Dark Night, The County Line",
+      "artist": "岡田拓郎",
+      "year": "2025",
+      "releaseDate": "2025-03-07",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_3794286.jpg",
+      "url": "https://hitujiotoko22.bandcamp.com/album/the-near-end-the-dark-night-the-county-line",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-010",
+      "title": "July 15, 2022",
+      "artist": "Stone Music",
+      "year": "2024",
+      "releaseDate": "2024-07-15",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_34995794.jpg",
+      "url": "https://www.discogs.com/release/34995794",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-011",
+      "title": "Jya, let's play free jazz.",
+      "artist": "shibatetsu + Hikaru Yamada + Kota Arai Trio",
+      "year": "2024",
+      "releaseDate": "2024-06-15",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://opaclabel.bandcamp.com/album/jya-let-s-play-free-jazz",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-012",
+      "title": "the insect",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2024",
+      "releaseDate": "2024-02-15",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/custom_075.jpg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/the-insect-2",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-013",
+      "title": "Gust 30th Anniversary Premium CD-Box",
+      "artist": "Various",
+      "year": "2024",
+      "releaseDate": "2024-01-14",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_36292453.jpg",
+      "url": "https://www.discogs.com/release/36292453",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-014",
+      "title": "Mondendal",
+      "artist": "平井庸一",
+      "year": "2023",
+      "releaseDate": "2023-11-22",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/custom_074.webp",
+      "url": "https://diskunion.net/detail/1008745771",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-015",
+      "title": "Plants from the OT",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2023",
+      "releaseDate": "2023-09-22",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/plants-from-the-ot",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-016",
+      "title": "((O))",
+      "artist": "Group2",
+      "year": "2023",
+      "releaseDate": "2023-03-31",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-017",
+      "title": "mediafire beats vol.1",
+      "artist": "hikaru yamada",
+      "year": "2023",
+      "releaseDate": "2023-03-17",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/custom_071.jpg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/mediafire-beats-vol-1",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-018",
+      "title": "CONCERT AT SCOOL",
+      "artist": "Hayato Kurosawa, Hikaru Yamada, Wakana Ikeda & Ryotaro Miyasaka",
+      "year": "2022",
+      "releaseDate": "2022-11-04",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/custom_070.jpg",
+      "url": "https://hayatokurosawa.bandcamp.com/album/concert-at-scool",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-019",
+      "title": "トワイライト",
+      "artist": "自由ヶ丘 & 三月",
+      "year": "2022",
+      "releaseDate": "2022-10-27",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://local-visions.bandcamp.com/album/--25",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-020",
+      "title": "Betsu No Jikan",
+      "artist": "Takuro Okada",
+      "year": "2022",
+      "releaseDate": "2022-08-31",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_2886532.jpg",
+      "url": "https://www.discogs.com/master/2886532",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-021",
+      "title": "何もないです",
+      "artist": "Till Yawuh",
+      "year": "2022",
+      "releaseDate": "2022-06-22",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/custom_085.png",
+      "url": "https://local-visions.bandcamp.com/album/--22",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-022",
+      "title": "studio demo and cover 2012-2014",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2021",
+      "releaseDate": "2021-11-19",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/studio-demo-and-cover-2012-2014",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-023",
+      "title": "genre music → genre music (repack)",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2021",
+      "releaseDate": "2021-11-19",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/genre-music-genre-music-repack",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-024",
+      "title": "moon",
+      "artist": "hikaru yamada and metal casting jazz ensemble",
+      "year": "2021",
+      "releaseDate": "2021-11-06",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_21270433.jpg",
+      "url": "https://local-visions.bandcamp.com/album/moon",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-025",
+      "title": "Live at Ftarri, October 4, 2021",
+      "artist": "Hikaru Yamada",
+      "year": "2021",
+      "releaseDate": "2021-11-05",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_29767870.jpg",
+      "url": "https://ftarrilive.bandcamp.com/album/live-at-ftarri-october-4-2021",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-026",
+      "title": "提案 / 電話のあとで",
+      "artist": "feather shuttles forever",
+      "year": "2021",
+      "releaseDate": "2021-03-24",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_17997379.jpg",
+      "url": "https://p-vine.jp/music/p7-6272",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-027",
+      "title": "The Hornet",
+      "artist": "平井庸一",
+      "year": "2020",
+      "releaseDate": "2020-12-09",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/custom_063.jpg",
+      "url": "https://l7-songib.hatenablog.com/entry/2020/12/06/024808",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-028",
+      "title": "Opto1:高野ユニコ",
+      "artist": "光学 (Koh-Gaku)",
+      "year": "2020",
+      "releaseDate": "2020-12-05",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-029",
+      "title": "tiny pop – here’s that tiny days",
+      "artist": "various artists",
+      "year": "2020",
+      "releaseDate": "2020-01-08",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_2903698.jpg",
+      "url": "https://p-vine.jp/news/20191220-120000",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-030",
+      "title": "tiny pop Mix - Original Artifacts from the First Tiny Era 2014-2020",
+      "artist": "Hikaru Yamada",
+      "year": "2020",
+      "releaseDate": "2020",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_19373062.jpg",
+      "url": "https://www.discogs.com/release/19373062",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-031",
+      "title": "tiny pop – tiny side of life",
+      "artist": "various artists",
+      "year": "2019",
+      "releaseDate": "2019-12-20",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://p-vine.jp/news/20191220-120000",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-032",
+      "title": "Tiny Pop Fes Disc 1",
+      "artist": "Various",
+      "year": "2019",
+      "releaseDate": "2019-10-05",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_15348701.jpg",
+      "url": "https://www.discogs.com/release/15348701",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-033",
+      "title": "知らないパレード",
+      "artist": "んミィバンド",
+      "year": "2019",
+      "releaseDate": "2019-09-14",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-034",
+      "title": "Y",
+      "artist": "South Penguin",
+      "year": "2019",
+      "releaseDate": "2019-08-02",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://p-vine.jp/music/pcd-83015",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-035",
+      "title": "空飛ぶ円盤 (だけの) 記録",
+      "artist": "hikaru yamada & 大谷能生",
+      "year": "2019",
+      "releaseDate": "2019-07-19",
+      "label": "",
+      "format": "",
       "category": "leader",
       "cover": "assets/cover-placeholder.svg",
       "url": "",
       "notes": {
-        "en": "Fourth album. Released October 10, 2025.",
-        "ja": "4作目のアルバム。2025年10月10日発売。"
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-036",
+      "title": "In Between",
+      "artist": "VOLOJZA",
+      "year": "2019",
+      "releaseDate": "2019-07-17",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-037",
+      "title": "ひかりのうた / おだやかに ひそやかに",
+      "artist": "んミィ & ゆめであいましょう",
+      "year": "2019",
+      "releaseDate": "2019-06-02",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-038",
+      "title": "we oscillate!",
+      "artist": "hikaru yamada hayato kurosawa duo",
+      "year": "2019",
+      "releaseDate": "2019-04-25",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_14001692.jpg",
+      "url": "https://companysha.com/cmpns002",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-039",
+      "title": "幽体ぐらいでちょうど良い",
+      "artist": "paya",
+      "year": "2019",
+      "releaseDate": "2019-04-15",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-040",
+      "title": "World Shrink Within a Blink",
+      "artist": "Monkey in Yellow",
+      "year": "2019",
+      "releaseDate": "2019-03-22",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-041",
+      "title": "泡沫 (utakata)",
+      "artist": "utakata",
+      "year": "2019",
+      "releaseDate": "2019-03-18",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-042",
+      "title": "amphibian EP",
+      "artist": "クロウタドリ",
+      "year": "2019",
+      "releaseDate": "2019-02-14",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-043",
+      "title": "図上のシーサイドタウン",
+      "artist": "feather shuttles forever",
+      "year": "2019",
+      "releaseDate": "2019-01-19",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_1839013.jpg",
+      "url": "https://local-visions.bandcamp.com/album/--7",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-044",
+      "title": "クルマのふたり",
+      "artist": "水中図鑑",
+      "year": "2018",
+      "releaseDate": "2018-11-16",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-045",
+      "title": "Everything drops except stamps",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2018",
+      "releaseDate": "2018-10-15",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/custom_047.jpg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/everything-drops-except-stamps-excerpts",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-046",
+      "title": "未開の惑星",
+      "artist": "SNJO",
+      "year": "2018",
+      "releaseDate": "2018-10-06",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://local-visions.bandcamp.com/album/--5",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-047",
+      "title": "忘れた頃に手紙をよこさないで",
+      "artist": "tamao ninomiya",
+      "year": "2018",
+      "releaseDate": "2018-10-01",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-048",
+      "title": "「シンガポール祭り2018」コンピレーションアルバム",
+      "artist": "various artists",
+      "year": "2018",
+      "releaseDate": "2018-09-07",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-049",
+      "title": "BE QUIET",
+      "artist": "various artists",
+      "year": "2018",
+      "releaseDate": "2018-07-31",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_29836849.jpg",
+      "url": "https://www.discogs.com/release/29836849",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-050",
+      "title": "映画『馬の骨』",
+      "artist": "岡田拓郎",
+      "year": "2018",
+      "releaseDate": "2018-06-02",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-051",
+      "title": "提案",
+      "artist": "feather shuttles forever",
+      "year": "2018",
+      "releaseDate": "2018-05-22",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-052",
+      "title": "サクラ",
+      "artist": "前野健太",
+      "year": "2018",
+      "releaseDate": "2018-04-25",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/custom_040.jpg",
+      "url": "https://maenokenta.com/sakura/",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-053",
+      "title": "Lukewarm",
+      "artist": "さとうもか",
+      "year": "2018",
+      "releaseDate": "2018-03-14",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://open.spotify.com/intl-ja/album/16uiJ9U33rAHRiWlbToud3",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-054",
+      "title": "知らない家路",
+      "artist": "んミィ",
+      "year": "2018",
+      "releaseDate": "2018-02-26",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-055",
+      "title": "Chamber And Field Works (2015-2017)",
+      "artist": "Bruno Duplant - Taku Sugimoto / Suidobashi Chamber Ensemble",
+      "year": "2018",
+      "releaseDate": "2018-02",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_11706199.jpg",
+      "url": "https://www.soundohm.com/product/chamber-and-field-works-2",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-056",
+      "title": "慕情 in da tracks",
+      "artist": "various artists",
+      "year": "2018",
+      "releaseDate": "2018-01-01",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-057",
+      "title": "実験音楽演奏会 2",
+      "artist": "実験音楽演奏会",
+      "year": "2017",
+      "releaseDate": "2017-11-18",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-058",
+      "title": "太陽肛門スパパーンと人間",
+      "artist": "太陽肛門スパパーン",
+      "year": "2017",
+      "releaseDate": "2017-10-04",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_11360746.jpg",
+      "url": "https://www.discogs.com/release/11360746",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-059",
+      "title": "feather shuttles forever",
+      "artist": "feather shuttles forever",
+      "year": "2017",
+      "releaseDate": "2017-02-25",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_1246724.jpg",
+      "url": "https://feather-shuttles-forever.bandcamp.com/album/feather-shuttles-forever",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-060",
+      "title": "Dazzle",
+      "artist": "this cat",
+      "year": "2016",
+      "releaseDate": "2016-12-31",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_24110618.jpg",
+      "url": "https://www.discogs.com/release/24110618",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-061",
+      "title": "しあわせの魔法",
+      "artist": "毛玉",
+      "year": "2016",
+      "releaseDate": "2016-12-14",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/custom_032.jpg",
+      "url": "https://books.rakuten.co.jp/rb/14558140/",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-062",
+      "title": "the have-not’s 2nd savannah band",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2016",
+      "releaseDate": "2016-11-23",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/custom_031.jpg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/the-have-nots-2nd-savannah-band",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-063",
+      "title": "summered",
+      "artist": "this cat",
+      "year": "2016",
+      "releaseDate": "2016-06-11",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_24110546.jpg",
+      "url": "https://www.discogs.com/release/24110546",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-064",
+      "title": "SF",
+      "artist": "入江陽",
+      "year": "2016",
+      "releaseDate": "2016-01-20",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/custom_029.jpg",
+      "url": "https://ototoy.jp/_/default/p/59360",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-065",
+      "title": "Reflections / Entering #2",
+      "artist": "Okada Takuro Electro-Acoustic Ensemble",
+      "year": "2015",
+      "releaseDate": "2015-12-11",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://hitujiotoko22.bandcamp.com/track/reflections-entering-2-single",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-066",
+      "title": "Ondo Dimensions",
+      "artist": "various artists",
+      "year": "2015",
+      "releaseDate": "2015-11-01",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_8306512.jpg",
+      "url": "https://www.discogs.com/release/8306512",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-067",
+      "title": "映画『ディアーディアー』",
+      "artist": "岡田拓郎",
+      "year": "2015",
+      "releaseDate": "2015-10-24",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-068",
+      "title": "ガクヅケ木田の真夏ディナーショー",
+      "artist": "ガクヅケ木田",
+      "year": "2015",
+      "releaseDate": "2015-10-23",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-069",
+      "title": "《《》》",
+      "artist": "《《》》 (metsu)",
+      "year": "2015",
+      "releaseDate": "2015-07-22",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-070",
+      "title": "Ftarri Third Anniversary Vol. 1",
+      "artist": "various artists",
+      "year": "2015",
+      "releaseDate": "2015-07-04",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_8225190.jpg",
+      "url": "https://www.ftarri.com/meenna/888/index.html",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-071",
+      "title": "plus one",
+      "artist": "various artists",
+      "year": "2015",
+      "releaseDate": "2015-06-13",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_1246654.jpg",
+      "url": "https://www.discogs.com/master/1246654",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-072",
+      "title": "FROST",
+      "artist": "10,10,10",
+      "year": "2015",
+      "releaseDate": "2015-05-06",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-073",
+      "title": "#農EndTheory",
+      "artist": "DIZZY from #NokyoTribe",
+      "year": "2015",
+      "releaseDate": "2015-02-15",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_11849484.jpg",
+      "url": "https://www.discogs.com/release/11849484",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-074",
+      "title": "仕事",
+      "artist": "入江陽",
+      "year": "2015",
+      "releaseDate": "2015-01-07",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-075",
+      "title": "Ftarri Christmas",
+      "artist": "various artists",
+      "year": "2014",
+      "releaseDate": "2014-12-25",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_7317751.jpg",
+      "url": "https://www.discogs.com/release/7317751",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-076",
+      "title": "新しい生活",
+      "artist": "毛玉",
+      "year": "2014",
+      "releaseDate": "2014-12-24",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/custom_017.jpg",
+      "url": "https://books.rakuten.co.jp/rb/13024458/",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-077",
+      "title": "POWER COMPILATION FILES Vol.1",
+      "artist": "various artists",
+      "year": "2014",
+      "releaseDate": "2014-12",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-078",
+      "title": "HOMEWORK",
+      "artist": "MCビル風",
+      "year": "2014",
+      "releaseDate": "2014-09-07",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-079",
+      "title": "librarians 2014.8.29",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2014",
+      "releaseDate": "2014-09-02",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_1246709.jpg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/librarians-2014829",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-080",
+      "title": "10,10,10 mixtape vol.5",
+      "artist": "10,10,10",
+      "year": "2014",
+      "releaseDate": "2014-09",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-081",
+      "title": "10,10,10 mixtape vol.4",
+      "artist": "10,10,10",
+      "year": "2014",
+      "releaseDate": "2014-09",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-082",
+      "title": "10,10,10 tracks (inst)",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2014",
+      "releaseDate": "2014-08-20",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/album/101010-tracks-inst",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-083",
+      "title": "10,10,10 mixtape vol.3",
+      "artist": "10,10,10",
+      "year": "2014",
+      "releaseDate": "2014-07-01",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-084",
+      "title": "10,10,10 mixtape vol.2",
+      "artist": "10,10,10",
+      "year": "2014",
+      "releaseDate": "2014-06-21",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-085",
+      "title": "genre music → genre music",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2014",
+      "releaseDate": "2014-05-21",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_2837195.jpg",
+      "url": "https://ekytropics.blogspot.com/2014/",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-086",
+      "title": "ElecTropicalismo – Live at Mona-Records",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2014",
+      "releaseDate": "2014-01-03",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-087",
+      "title": "the rough guide to samplin’ pop",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2013",
+      "releaseDate": "2013-09",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-088",
+      "title": "Live Volume",
+      "artist": "RMSS Systems Inc.",
+      "year": "2013",
+      "releaseDate": "2013-08-24",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_590173.jpg",
+      "url": "https://rmsssystemsinc.bandcamp.com/album/live-volume-2",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-089",
+      "title": "samplin’pop study vol.1",
+      "artist": "hikaru yamada and the librarians",
+      "year": "2013",
+      "releaseDate": "2013-07-20",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-090",
+      "title": "Live at mona records",
+      "artist": "入江陽",
+      "year": "2013",
+      "releaseDate": "2013-02-02",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/cover-placeholder.svg",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-091",
+      "title": "Lime",
+      "artist": "Alexandr Vasilyev & Hikaru Yamada",
+      "year": "2012",
+      "releaseDate": "2012-09-11",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_3875446.jpg",
+      "url": "https://www.discogs.com/release/3875446",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-092",
+      "title": "Oil-Blooded Bird",
+      "artist": "Hikaru Yamada & RMSS Systems Inc.",
+      "year": "2012",
+      "releaseDate": "2012-08-17",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "cover": "assets/covers/discogs_3807799.jpg",
+      "url": "https://www.discogs.com/release/3807799",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-093",
+      "title": "Soundtrack For Ian Licht Film Meter",
+      "artist": "Various",
+      "year": "2012",
+      "releaseDate": "2012-08-01",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_3764442.jpg",
+      "url": "https://www.discogs.com/release/3764442",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-094",
+      "title": "WNA Compilation Vol. 2",
+      "artist": "Various",
+      "year": "2012",
+      "releaseDate": "2012-03-18",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_3482319.jpg",
+      "url": "https://www.discogs.com/release/3482319",
+      "notes": {
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "id": "release-095",
+      "title": "窓 / 深呼吸",
+      "artist": "The World Will Tear Us Apart",
+      "year": "",
+      "releaseDate": "",
+      "label": "",
+      "format": "",
+      "category": "sideman",
+      "cover": "assets/covers/discogs_27880641.jpg",
+      "url": "https://www.discogs.com/release/27880641",
+      "notes": {
+        "en": "",
+        "ja": ""
       }
     }
   ],

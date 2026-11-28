@@ -1,0 +1,28 @@
+ARTWORK QUALITY REVIEW
+
+Image files in received ZIP: 49
+Image files accepted: 47
+Rejected false positives: 2
+Unfilled entries after correction: 48
+
+REJECTED
+- tiny pop – tiny side of life: collector downloaded https://p-vine.jp/images/logothumb.jpg,
+  which is a P-VINE logo rather than the release cover.
+- Y: the exact same P-VINE logo was downloaded; not release-specific artwork.
+
+CHECKS COMPLETED
+- Every included image was decodable by Pillow.
+- The embedded release list contains 95 rows, aligned to the 95 status rows.
+- All 47 local image references point to files inside this package.
+- No included image files have identical SHA-256 hashes.
+- Original catalogue data and release links were preserved.
+- Cover downloads were NOT re-attempted; this is a validation/integration of
+  the user-uploaded collection results, not a new full catalogue crawl.
+
+EDITORIAL REMINDERS
+- Other matching images may still need human verification against release pages.
+- Some covers are only 300-350px wide and may look soft on high-resolution monitors.
+- Release / credit catalogue completeness has not been independently audited.
+- To fill missing artworks, add a verified image to covers/ and update the
+  cover_local field in the discography.html embedded data (or regenerate from
+  the original manifest using the collector tool).

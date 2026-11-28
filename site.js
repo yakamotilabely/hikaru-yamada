@@ -33,8 +33,8 @@ function render(){
     const f=document.getElementById('filters'),r=document.getElementById('releases');
     function draw(){
       f.innerHTML=categories.map(([key,label])=>`<button type="button" data-filter="${key}" class="${key===selected?'active':''}">${label}</button>`).join('');
-      const entries=(data.releases||[]).filter(x=>selected==='all'||x.category===selected).sort((a,b)=>Number(b.year||0)-Number(a.year||0));
-      r.innerHTML=entries.length ? entries.map(x=>`<article class="entry"><img src="${e(image(x.cover))}" alt="${e(x.title)} — cover" loading="lazy"><div><h3>${e(x.title)}</h3><p class="meta">${[x.artist,x.year,x.label,x.format].filter(Boolean).map(e).join(' · ')}</p>${localized(x.notes)?`<p>${e(localized(x.notes))}</p>`:''}${link(x.url,t('Listen / Details','試聴・詳細'))}</div></article>`).join('') : `<p class="muted">${t('No entries yet.','まだ登録がありません。')}</p>`;
+      const entries=(data.releases||[]).filter(x=>selected==='all'||x.category===selected).sort((a,b)=>String(b.releaseDate||b.year||'').localeCompare(String(a.releaseDate||a.year||'')));
+      r.innerHTML=entries.length ? entries.map(x=>`<article class="entry"><img src="${e(image(x.cover))}" alt="${e(x.title)} — cover" loading="lazy"><div><h3>${e(x.title)}</h3><p class="meta">${[x.artist,x.releaseDate||x.year,x.label,x.format].filter(Boolean).map(e).join(' · ')}</p>${localized(x.notes)?`<p>${e(localized(x.notes))}</p>`:''}${link(x.url,t('Listen / Details','試聴・詳細'))}</div></article>`).join('') : `<p class="muted">${t('No entries yet.','まだ登録がありません。')}</p>`;
       f.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.filter;draw();}));
     }
     draw();
