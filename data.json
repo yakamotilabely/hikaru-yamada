@@ -9,7 +9,12 @@
     "bio": {
       "en": "Hikaru Yamada is a Tokyo-based saxophonist, composer and producer. His work includes jazz, improvisation, sampling-based pop and music production. He leads hikaru yamada and the librarians and founded OPAC LABEL in 2024.",
       "ja": "東京を拠点に活動するサックス奏者、作曲家、プロデューサー。ジャズ、即興演奏、サンプリングを用いたポップス、音楽制作などに取り組む。hikaru yamada and the librariansを主宰し、2024年にOPAC LABELを設立。"
-    }
+    },
+    "professionalCredits": {
+      "en": "Selected professional credits in game audio and music production.",
+      "ja": "ゲーム音響・音楽制作などの職務上のクレジット。"
+    },
+    "professionalLink": "https://vgmdb.net/artist/34588"
   },
   "releases": [
     {
@@ -1553,5 +1558,8 @@
       "url": ""
     }
   ],
-  "live": []
+  "live": [],
+  "media": [],
+  "news": [],
+  "blog": []
 }

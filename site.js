@@ -18,6 +18,9 @@ function render(){
   document.querySelector('[data-nav="discography"]').textContent=t('Discography','作品一覧');
   document.querySelector('[data-nav="projects"]').textContent=t('Projects','プロジェクト');
   document.querySelector('[data-nav="live"]').textContent=t('Live','ライブ');
+  document.querySelector('[data-nav="media"]').textContent=t('Media','メディア');
+  document.querySelector('[data-nav="news"]').textContent=t('News','ニュース');
+  document.querySelector('[data-nav="blog"]').textContent=t('Blog','ブログ');
   const c=document.getElementById('content'),s=data.site||{};
   if(page==='bio'){
     c.innerHTML=`<figure class="portraitfigure"><img class="portrait" src="${e(image(s.photo))}" alt="Hikaru Yamada"><figcaption>${e(s.photoCredit||'')}</figcaption></figure>
@@ -25,7 +28,7 @@ function render(){
       ${e(localized(s.bio)).split(/\n\n+/).map(x=>`<p>${x.replace(/\n/g,'<br>')}</p>`).join('')}
       <div class="clear"></div><h2 id="contact" style="margin-top:35px">${t('Contact','お問い合わせ')}</h2>
       ${s.contact?`<p><a href="mailto:${e(s.contact)}">${e(s.contact)}</a></p>`:`<p class="muted">${t('Contact details to be added.','連絡先は準備中です。')}</p>`}
-      ${(s.links||[]).map(x=>link(x.url,x.label)).filter(Boolean).join(' · ')}`;
+      ${(s.links||[]).map(x=>link(x.url,x.label)).filter(Boolean).join(' · ')}<div class="clear"></div><section class="professional-credits"><h3>${t('Other professional credits','その他の制作クレジット')}</h3><p>${e(localized(s.professionalCredits))} ${link(s.professionalLink,'VGMdb')}</p></section>`;
   } else if(page==='discography'){
     c.innerHTML=`<h2>${t('Discography','作品一覧')}</h2><div class="filter" id="filters"></div><div id="releases"></div>`;
     const categories=[['all',t('All','すべて')],['leader',t('Leader / Group','リーダー・グループ')],['sideman',t('Appearances','参加作品')],['production',t('Production','プロデュース')]];
@@ -38,6 +41,10 @@ function render(){
       f.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.filter;draw();}));
     }
     draw();
+  } else if(['media','news','blog'].includes(page)){
+    const labels={media:t('Media / Press','メディア掲載・出演'),news:t('News','ニュース'),blog:t('Blog','ブログ')};
+    const list=(data[page]||[]).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+    c.innerHTML=`<h2>${labels[page]}</h2>${list.length?list.map(x=>`<article class="project"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}</article>`).join(''):`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`}`;
   } else if(page==='projects'){
     c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}</section>`).join('')}`;
   } else if(page==='live'){
