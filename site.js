@@ -6,6 +6,9 @@ let lang = sessionStorage.getItem('hy-lang') === 'ja' ? 'ja' : 'en';
 const t = (en,ja) => lang === 'ja' ? ja : en;
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url = s => {try {let u = new URL(s,location.href); return ['https:','http:'].includes(u.protocol) ? u.href : '';}catch{return '';}};
+const mediaSrc = s => { if(/^assets\/[\w./-]+$/.test(s||'')) return s;return url(s); };
+const videoEmbed = s => {try {const u=new URL(s);if(u.protocol!=='https:')return '';let id='';if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)&&u.pathname==='/watch')id=u.searchParams.get('v')||'';if(u.hostname==='youtu.be')id=u.pathname.slice(1);if(!/^[A-Za-z0-9_-]{11}$/.test(id))return '';return `https://www.youtube-nocookie.com/embed/${id}`;}catch{return '';}};
+function renderAttachments(items){if(!Array.isArray(items)||!items.length)return '';return `<div class="attachments">${items.map(item=>{const src=mediaSrc(item?.src),kind=item?.type,caption=e(item?.caption||'');if(!src)return '';if(kind==='image')return `<figure><img loading="lazy" src="${e(src)}" alt="${caption}">${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='audio')return `<figure><audio controls preload="none" src="${e(src)}">Audio unavailable.</audio>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='video')return `<figure><video controls preload="none" playsinline src="${e(src)}">Video unavailable.</video>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='youtube'){const embed=videoEmbed(src);return embed?`<figure><iframe loading="lazy" src="${e(embed)}" title="${caption||'YouTube video'}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`:'';}return '';}).join('')}</div>`;}
 const image = s => {if(!s)return 'assets/cover-placeholder.svg'; if(/^assets\/[\w./-]+$/.test(s))return s; return url(s) || 'assets/cover-placeholder.svg';};
 const localized = v => typeof v === 'object' && v !== null ? (v[lang] || v.en || v.ja || '') : (v || '');
 const link = (u,label) => url(u) ? `<a href="${e(url(u))}" target="_blank" rel="noopener noreferrer">${e(label)}</a>` : '';
@@ -18,6 +21,7 @@ function render(){
   document.querySelector('[data-nav="discography"]').textContent=t('Discography','作品一覧');
   document.querySelector('[data-nav="projects"]').textContent=t('Projects','プロジェクト');
   document.querySelector('[data-nav="live"]').textContent=t('Live','ライブ');
+  document.querySelector('[data-nav="pastLive"]').textContent=t('Past Live','過去のライブ');
   document.querySelector('[data-nav="media"]').textContent=t('Media','メディア');
   document.querySelector('[data-nav="news"]').textContent=t('News','ニュース');
   document.querySelector('[data-nav="blog"]').textContent=t('Blog','ブログ');
@@ -26,7 +30,7 @@ function render(){
     c.innerHTML=`<figure class="portraitfigure"><img class="portrait" src="${e(image(s.photo))}" alt="Hikaru Yamada"><figcaption>${e(s.photoCredit||'')}</figcaption></figure>
       <h2>${t('Biography','略歴')}</h2>
       ${e(localized(s.bio)).split(/\n\n+/).map(x=>`<p>${x.replace(/\n/g,'<br>')}</p>`).join('')}
-      <div class="clear"></div><h2 id="contact" style="margin-top:35px">${t('Contact','お問い合わせ')}</h2>
+      ${renderAttachments(s.attachments)}<div class="clear"></div><h2 id="contact" style="margin-top:35px">${t('Contact','お問い合わせ')}</h2>
       ${s.contact?`<p><a href="mailto:${e(s.contact)}">${e(s.contact)}</a></p>`:`<p class="muted">${t('Contact details to be added.','連絡先は準備中です。')}</p>`}
       ${(s.links||[]).map(x=>link(x.url,x.label)).filter(Boolean).join(' · ')}<div class="clear"></div><section class="professional-credits"><h3>${t('Other professional credits','その他の制作クレジット')}</h3><p>${e(localized(s.professionalCredits))} ${link(s.professionalLink,'VGMdb')}</p></section>`;
   } else if(page==='discography'){
@@ -37,19 +41,22 @@ function render(){
     function draw(){
       f.innerHTML=categories.map(([key,label])=>`<button type="button" data-filter="${key}" class="${key===selected?'active':''}">${label}</button>`).join('');
       const entries=(data.releases||[]).filter(x=>selected==='all'||x.category===selected).sort((a,b)=>String(b.releaseDate||b.year||'').localeCompare(String(a.releaseDate||a.year||'')));
-      r.innerHTML=entries.length ? entries.map(x=>`<article class="entry"><img src="${e(image(x.cover))}" alt="${e(x.title)} — cover" loading="lazy"><div><h3>${e(x.title)}</h3><p class="meta">${[x.artist,x.releaseDate||x.year,x.label,x.format].filter(Boolean).map(e).join(' · ')}</p>${localized(x.notes)?`<p>${e(localized(x.notes))}</p>`:''}${link(x.url,t('Listen / Details','試聴・詳細'))}</div></article>`).join('') : `<p class="muted">${t('No entries yet.','まだ登録がありません。')}</p>`;
+      r.innerHTML=entries.length ? entries.map(x=>`<article class="entry"><img src="${e(image(x.cover))}" alt="${e(x.title)} — cover" loading="lazy"><div><h3>${e(x.title)}</h3><p class="meta">${[x.artist,x.releaseDate||x.year,x.label,x.format].filter(Boolean).map(e).join(' · ')}</p>${localized(x.notes)?`<p>${e(localized(x.notes))}</p>`:''}${link(x.url,t('Listen / Details','試聴・詳細'))}${renderAttachments(x.attachments)}</div></article>`).join('') : `<p class="muted">${t('No entries yet.','まだ登録がありません。')}</p>`;
       f.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.filter;draw();}));
     }
     draw();
   } else if(['media','news','blog'].includes(page)){
     const labels={media:t('Media / Press','メディア掲載・出演'),news:t('News','ニュース'),blog:t('Blog','ブログ')};
     const list=(data[page]||[]).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
-    c.innerHTML=`<h2>${labels[page]}</h2>${list.length?list.map(x=>`<article class="project"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}</article>`).join(''):`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`}`;
+    c.innerHTML=`<h2>${labels[page]}</h2>${list.length?list.map(x=>`<article class="project"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}${renderAttachments(x.attachments)}</article>`).join(''):`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`}`;
   } else if(page==='projects'){
-    c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}</section>`).join('')}`;
-  } else if(page==='live'){
-    const live=(data.live||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-    c.innerHTML=`<h2>${t('Live','ライブ')}</h2>${live.length?live.map(x=>`<article class="project"><h3>${e(x.date)} — ${e(x.title)}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${link(x.url,t('Details','詳細'))}</article>`).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`}`;
+    c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}${renderAttachments(x.attachments)}</section>`).join('')}`;
+  } else if(page==='live'||page==='pastLive'){
+    const live=(data[page]||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+    const entry=x=>`<article class="project live-entry"><h3>${e(x.date)} — ${e(x.title)}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${x.performers?`<p class="live-performers">${e(x.performers)}</p>`:''}${x.status==='告知のみ'?`<p class="live-status">${t('Announcement record','告知記録')}</p>`:''}${x.status==='中止'||x.status==='出演辞退'?`<p class="live-status">${e(x.status)}</p>`:''}${x.url?link(x.url,t('Details','詳細')):''}${renderAttachments(x.attachments)}</article>`;
+    const years=[...new Set(live.map(x=>String(x.date||'').slice(0,4)))];
+    c.innerHTML=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>${page==='pastLive'&&live.length?`<p class="muted">${t('Archive compiled from announcements and event materials; attendance is not independently verified for all entries.','告知・公演資料をもとにした記録です。一部の公演は出演実績未確認です。')}</p><div class="live-years">${years.map(y=>`<a href="#year-${e(y)}">${e(y)}</a>`).join(' ')}</div>${years.map(y=>`<section id="year-${e(y)}"><h3 class="live-year">${e(y)}</h3>${live.filter(x=>String(x.date||'').slice(0,4)===y).map(entry).join('')}</section>`).join('')}`:live.length?live.map(entry).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`}`;
+    if(page==='pastLive')c.querySelectorAll('.attachments figure img').forEach(img=>{const a=document.createElement('a');a.href=img.src;a.target='_blank';a.rel='noopener noreferrer';img.replaceWith(a);a.append(img);});
   }
 }
 function setLang(l){lang=l;sessionStorage.setItem('hy-lang',lang);render();}
