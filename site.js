@@ -6,7 +6,7 @@ let selectedLiveYear = null;
 let lang = sessionStorage.getItem('hy-lang') === 'ja' ? 'ja' : 'en';
 const t = (en,ja) => lang === 'ja' ? ja : en;
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const url = s => {if(typeof s!=='string'||!s.trim())return '';try {let u = new URL(s.trim(),location.href); return ['https:','http:'].includes(u.protocol) ? u.href : '';}catch{return '';}};
+const url = s => {try {let u = new URL(s,location.href); return ['https:','http:'].includes(u.protocol) ? u.href : '';}catch{return '';}};
 const mediaSrc = s => { if(/^assets\/[\w./-]+$/.test(s||'')) return s;return url(s); };
 const videoEmbed = s => {try {const u=new URL(s);if(u.protocol!=='https:')return '';let id='';if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)&&u.pathname==='/watch')id=u.searchParams.get('v')||'';if(u.hostname==='youtu.be')id=u.pathname.slice(1);if(!/^[A-Za-z0-9_-]{11}$/.test(id))return '';return `https://www.youtube-nocookie.com/embed/${id}`;}catch{return '';}};
 function renderAttachments(items){if(!Array.isArray(items)||!items.length)return '';return `<div class="attachments">${items.map(item=>{const src=mediaSrc(item?.src),kind=item?.type,caption=e(item?.caption||'');if(!src)return '';if(kind==='image')return `<figure><img loading="lazy" src="${e(src)}" alt="${caption}">${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='audio')return `<figure><audio controls preload="none" src="${e(src)}">Audio unavailable.</audio>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='video')return `<figure><video controls preload="none" playsinline src="${e(src)}">Video unavailable.</video>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='youtube'){const embed=videoEmbed(src);return embed?`<figure><iframe loading="lazy" src="${e(embed)}" title="${caption||'YouTube video'}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`:'';}return '';}).join('')}</div>`;}
@@ -49,20 +49,7 @@ function render(){
   } else if(['media','news','blog'].includes(page)){
     const labels={media:t('Media / Press','メディア掲載・出演'),news:t('News','ニュース'),blog:t('Blog','ブログ')};
     const list=(data[page]||[]).filter(x=>!String(x.id).startsWith('live-archive-images-')).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
-    const article=x=>`<article class="project"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${page==='blog'?'':link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}${renderAttachments(x.attachments)}</article>`;
-    const empty=`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`;
-    if(page!=='blog'||!list.length){c.innerHTML=`<h2>${labels[page]}</h2>${list.length?list.map(article).join(''):empty}`;}
-    else{
-      const groups=new Map();
-      for(const x of list){const match=String(x.date||'').match(/^(\d{4})-(0[1-9]|1[0-2])(?:-|$)/);const year=match?match[1]:'unknown',month=match?match[2]:'unknown';if(!groups.has(year))groups.set(year,new Map());const months=groups.get(year);if(!months.has(month))months.set(month,[]);months.get(month).push(x);}
-      c.innerHTML=`<h2>${labels[page]}</h2><div id="blog-archive"></div>`;
-      const root=document.getElementById('blog-archive');
-      let firstYear=true;
-      for(const [year,months] of groups){const y=document.createElement('details');y.className='blog-year';const ys=document.createElement('summary');ys.style.cursor='pointer';ys.style.padding='12px 0';ys.textContent=(year==='unknown'?t('Undated','日付不明'):year+t('','年'))+' ('+[...months.values()].reduce((n,a)=>n+a.length,0)+')';y.append(ys);root.append(y);let firstMonth=true;
-        for(const [month,posts] of months){const m=document.createElement('details');m.className='blog-month';m.style.marginLeft='1em';const ms=document.createElement('summary');ms.style.cursor='pointer';ms.style.padding='8px 0';ms.textContent=(month==='unknown'?t('Undated','日付不明'):t(year+'-'+month,Number(month)+'月'))+' ('+posts.length+')';const body=document.createElement('div');m.append(ms,body);y.append(m);const update=()=>{if(y.open&&m.open){if(!body.hasChildNodes())body.innerHTML=posts.map(article).join('');}else body.replaceChildren();};m.addEventListener('toggle',update);y.addEventListener('toggle',update);if(firstYear&&firstMonth)m.open=true;firstMonth=false;}
-        if(firstYear)y.open=true;firstYear=false;
-      }
-    }
+    c.innerHTML=`<h2>${labels[page]}</h2>${list.length?list.map(x=>`<article class="project"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}${renderAttachments(x.attachments)}</article>`).join(''):`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`}`;
   } else if(page==='projects'){
     c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}${renderAttachments(x.attachments)}</section>`).join('')}`;
   } else if(page==='live'||page==='pastLive'){
