@@ -1559,11 +1559,34 @@
       "url": ""
     }
   ],
-  "live": [],
+  "live": [
+    {
+      "id": "archive-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Currents",
+      "venue": "幡ヶ谷 forestlimit",
+      "city": "",
+      "url": "",
+      "performers": "平井庸一 / 大藏雅彦 / 山田光 / 埜咲ロクロウ / 荒井康太",
+      "status": "開催予定",
+      "attachments": []
+    }
+  ],
   "media": [],
   "news": [],
   "blog": [],
   "pastLive": [
+    {
+      "id": "archive-2026-07-18",
+      "date": "2026-07-18",
+      "title": "Mizuha CD発売記念船上ライブ",
+      "venue": "舟遊びみづは",
+      "city": "",
+      "url": "",
+      "performers": "Tatsu Aoki / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
     {
       "id": "archive-2026-06-15",
       "title": "山田光 solo / 川和田遼 trio",
@@ -1576,6 +1599,28 @@
       "attachments": []
     },
     {
+      "id": "archive-2026-06-03",
+      "date": "2026-06-03",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2026-05-18",
+      "date": "2026-05-18",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2026-03-10",
       "title": "インタラプション CD発売記念",
       "date": "2026-03-10",
@@ -1584,6 +1629,28 @@
       "url": "",
       "performers": "平井庸一 / 松井玲央 / 林栄一 / 山田光 / 大藏雅彦",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2026-02-05",
+      "date": "2026-02-05",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2025-12-26",
+      "date": "2025-12-26",
+      "title": "公演情報未確認",
+      "venue": "ANPU",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -1637,6 +1704,28 @@
       "attachments": []
     },
     {
+      "id": "archive-2025-11-21",
+      "date": "2025-11-21",
+      "title": "公演情報未確認",
+      "venue": "試聴室",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2025-11-15",
+      "date": "2025-11-15",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2025-11-13",
       "title": "osanpo vol.22",
       "date": "2025-11-13",
@@ -1645,6 +1734,17 @@
       "url": "",
       "performers": "山田光 / 佐藤綾音",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2025-11-01",
+      "date": "2025-11-01",
+      "title": "公演情報未確認",
+      "venue": "試聴室",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -1665,6 +1765,28 @@
       ]
     },
     {
+      "id": "archive-2025-06-02",
+      "date": "2025-06-02",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2025-05-25",
+      "date": "2025-05-25",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2025-05-18",
       "title": "Tatsu Aoki – Hikaru Yamada duo",
       "date": "2025-05-18",
@@ -1676,6 +1798,17 @@
       "attachments": []
     },
     {
+      "id": "archive-2025-04-30",
+      "date": "2025-04-30",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2025-03-14",
       "title": "平井庸一バンド（ゲスト）",
       "date": "2025-03-14",
@@ -1684,6 +1817,17 @@
       "url": "",
       "performers": "平井庸一 / 山田光",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2025-02-06",
+      "date": "2025-02-06",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -1704,6 +1848,17 @@
       ]
     },
     {
+      "id": "archive-2024-10-09",
+      "date": "2024-10-09",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2024-09-11",
       "title": "戸上優子 from NY with 北田学, 山田光",
       "date": "2024-09-11",
@@ -1719,6 +1874,28 @@
           "caption": ""
         }
       ]
+    },
+    {
+      "id": "archive-2024-08-18",
+      "date": "2024-08-18",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2024-08-09",
+      "date": "2024-08-09",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
     },
     {
       "id": "archive-2024-07-03",
@@ -1754,6 +1931,50 @@
       "attachments": []
     },
     {
+      "id": "archive-2024-05-24",
+      "date": "2024-05-24",
+      "title": "公演情報未確認",
+      "venue": "Permian",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2024-05-20",
+      "date": "2024-05-20",
+      "title": "公演情報未確認",
+      "venue": "Permian",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2024-05-13",
+      "date": "2024-05-13",
+      "title": "公演情報未確認",
+      "venue": "ピットイン",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2024-04-28",
+      "date": "2024-04-28",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2024-04-15",
       "title": "平井庸一 JAZZ METAL BAND",
       "date": "2024-04-15",
@@ -1780,6 +2001,17 @@
           "caption": ""
         }
       ]
+    },
+    {
+      "id": "archive-2024-03-03",
+      "date": "2024-03-03",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
     },
     {
       "id": "archive-2024-02-17",
@@ -1810,6 +2042,17 @@
       "attachments": []
     },
     {
+      "id": "archive-2024-02-02",
+      "date": "2024-02-02",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2024-01-26",
       "title": "librarians / 大藏雅彦＋山田光",
       "date": "2024-01-26",
@@ -1827,6 +2070,61 @@
       ]
     },
     {
+      "id": "archive-2024-01-21",
+      "date": "2024-01-21",
+      "title": "公演情報未確認",
+      "venue": "ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2024-01-05",
+      "date": "2024-01-05",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2024-01-02",
+      "date": "2024-01-02",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2024-01-01",
+      "date": "2024-01-01",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2023-12-21",
+      "date": "2023-12-21",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2023-12-11",
       "title": "水面トリオ / librarians",
       "date": "2023-12-11",
@@ -1835,6 +2133,28 @@
       "url": "",
       "performers": "水面トリオ / hikaru yamada and the librarians",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2023-12-09",
+      "date": "2023-12-09",
+      "title": "公演情報未確認",
+      "venue": "試聴室",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2023-11-06",
+      "date": "2023-11-06",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -1905,6 +2225,17 @@
       "attachments": []
     },
     {
+      "id": "archive-2023-07-21",
+      "date": "2023-07-21",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2023-07-06",
       "title": "無題イベント vol.0",
       "date": "2023-07-06",
@@ -1938,6 +2269,17 @@
       "attachments": []
     },
     {
+      "id": "archive-2022-10-28",
+      "date": "2022-10-28",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2022-09-13",
       "title": "平井庸一トリオ＋大藏雅彦＋山田光",
       "date": "2022-09-13",
@@ -1946,6 +2288,17 @@
       "url": "",
       "performers": "平井庸一 / 大藏雅彦 / 山田光 / カイドーユタカ / 井谷享志",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2022-07-15",
+      "date": "2022-07-15",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -1971,6 +2324,61 @@
       "attachments": []
     },
     {
+      "id": "archive-2022-05-21",
+      "date": "2022-05-21",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2022-04-17",
+      "date": "2022-04-17",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2022-03-20",
+      "date": "2022-03-20",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2022-03-04",
+      "date": "2022-03-04",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2022-03-01",
+      "date": "2022-03-01",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2022-01-05",
       "title": "福袋付き新春コンサート、その3",
       "date": "2022-01-05",
@@ -1979,6 +2387,50 @@
       "url": "",
       "performers": "本藤美咲 / 山田光 / 細井徳太郎",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2022-01-02",
+      "date": "2022-01-02",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2021-11-06",
+      "date": "2021-11-06",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2021-10-30",
+      "date": "2021-10-30",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2021-10-15",
+      "date": "2021-10-15",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -1993,6 +2445,17 @@
       "attachments": []
     },
     {
+      "id": "archive-2021-09-08",
+      "date": "2021-09-08",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2021-06-23",
       "title": "平井庸一トリオ＋山田光",
       "date": "2021-06-23",
@@ -2001,6 +2464,17 @@
       "url": "",
       "performers": "平井庸一 / 山田光ほか",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2021-06-05",
+      "date": "2021-06-05",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -2015,6 +2489,39 @@
       "attachments": []
     },
     {
+      "id": "archive-2021-04-05",
+      "date": "2021-04-05",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2021-03-24",
+      "date": "2021-03-24",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2021-03-03",
+      "date": "2021-03-03",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2021-03-01",
       "title": "平井庸一バンド",
       "date": "2021-03-01",
@@ -2026,6 +2533,204 @@
       "attachments": []
     },
     {
+      "id": "archive-2020-12-09",
+      "date": "2020-12-09",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2020-09-08",
+      "date": "2020-09-08",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2020-07-21",
+      "date": "2020-07-21",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2020-04-05",
+      "date": "2020-04-05",
+      "title": "公演情報未確認",
+      "venue": "ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2020-01-20",
+      "date": "2020-01-20",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2020-01-08",
+      "date": "2020-01-08",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-09-16",
+      "date": "2019-09-16",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-09-07",
+      "date": "2019-09-07",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-08-24",
+      "date": "2019-08-24",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-08-14",
+      "date": "2019-08-14",
+      "title": "hikaru yamada＋入江陽",
+      "venue": "下北沢 THREE",
+      "city": "",
+      "url": "",
+      "performers": "Tsudio Studio / NECO ASOBI / Gimgigam / 森で暮らす / pr∫tptr▱ / hikaru yamada＋入江陽 / INDGMSK＋anó",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-07-23",
+      "date": "2019-07-23",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-07-21",
+      "date": "2019-07-21",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-07-15",
+      "date": "2019-07-15",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-07-14",
+      "date": "2019-07-14",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-06-18",
+      "date": "2019-06-18",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-06-09",
+      "date": "2019-06-09",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-05-29",
+      "date": "2019-05-29",
+      "title": "公演情報未確認",
+      "venue": "FORESTLIMIT",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-05-22",
+      "date": "2019-05-22",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2019-05-17",
       "title": "平井庸一 Strings Quintet",
       "date": "2019-05-17",
@@ -2033,6 +2738,127 @@
       "city": "",
       "url": "",
       "performers": "平井庸一 / 森川拓哉 / 土村和史 / カイドーユタカ / 井谷享志 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-05-10",
+      "date": "2019-05-10",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-05-02",
+      "date": "2019-05-02",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-04-27",
+      "date": "2019-04-27",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-04-21",
+      "date": "2019-04-21",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-04-20",
+      "date": "2019-04-20",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-03-25",
+      "date": "2019-03-25",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-02-08",
+      "date": "2019-02-08",
+      "title": "公演情報未確認",
+      "venue": "FORESTLIMIT",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-01-11",
+      "date": "2019-01-11",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2019-01-04",
+      "date": "2019-01-04",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-12-29",
+      "date": "2018-12-29",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-11-26",
+      "date": "2018-11-26",
+      "title": "second person vol.14",
+      "venue": "四谷喫茶茶会記",
+      "city": "",
+      "url": "",
+      "performers": "新井麻木 / 山田光",
       "status": "告知のみ",
       "attachments": []
     },
@@ -2059,6 +2885,50 @@
       "attachments": []
     },
     {
+      "id": "archive-2018-10-15",
+      "date": "2018-10-15",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-09-29",
+      "date": "2018-09-29",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-09-22",
+      "date": "2018-09-22",
+      "title": "inochi ゲスト出演",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "皆木大知 / 石塚博基 / 佐藤ゆか / 橋本詩苑 / 相原洋 / 河村集平 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-08-08",
+      "date": "2018-08-08",
+      "title": "CQ CREW",
+      "venue": "幡ヶ谷Forestlimit",
+      "city": "",
+      "url": "",
+      "performers": "NUL / 10,10,10 / ethno / hikaru yamada",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
       "id": "archive-2018-07-14",
       "title": "水面ラジオ 其の3 ジョン・ゾーン特集",
       "date": "2018-07-14",
@@ -2067,6 +2937,50 @@
       "url": "",
       "performers": "落合四郎 / 川和田遼 / 山田光（ゲスト）",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-07-07",
+      "date": "2018-07-07",
+      "title": "feather shuttles forever",
+      "venue": "神戸space eauuu",
+      "city": "",
+      "url": "",
+      "performers": "feather shuttles forever / SNJO / ゆ〜すほすてる / 台車＆タイ",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-04-29",
+      "date": "2018-04-29",
+      "title": "徳永将豪ソロ／トリオ",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "徳永将豪 / 山田光 / 荒井康太 / 高橋麻理絵",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-03-17",
+      "date": "2018-03-17",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-03-14",
+      "date": "2018-03-14",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -2081,6 +2995,28 @@
       "attachments": []
     },
     {
+      "id": "archive-2018-03-07",
+      "date": "2018-03-07",
+      "title": "公演情報未確認",
+      "venue": "FORESTLIMIT",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-02-27",
+      "date": "2018-02-27",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2018-02-24",
       "title": "NNMIEバンド",
       "date": "2018-02-24",
@@ -2092,6 +3028,127 @@
       "attachments": []
     },
     {
+      "id": "archive-2018-01-27",
+      "date": "2018-01-27",
+      "title": "集団即興演奏会",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "Samuel Dunscombe / 河野円 / 増渕顕史 / 池田陽子 / 浦裕幸 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-01-20",
+      "date": "2018-01-20",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2018-01-03",
+      "date": "2018-01-03",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-12-02",
+      "date": "2017-12-02",
+      "title": "this cat / librarians",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "this cat / 山田光 / 穴迫楓",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-11-12",
+      "date": "2017-11-12",
+      "title": "No Schools Recordings presents",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "Kuknacke / Sloth（大藏雅彦 / 神田聡 / 池田若菜 / 山田光）",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-10-10",
+      "date": "2017-10-10",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-10-08",
+      "date": "2017-10-08",
+      "title": "feather shuttles forever",
+      "venue": "駒込ラグロット",
+      "city": "",
+      "url": "",
+      "performers": "hikaru yamada / mukuchi",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-10-07",
+      "date": "2017-10-07",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-08-20",
+      "date": "2017-08-20",
+      "title": "Ftarri 5周年記念 その5",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "Sloth（大藏雅彦 / 山田光 / 池田若菜 / 神田聡） / ju sei＋mmm",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-06-04",
+      "date": "2017-06-04",
+      "title": "公演情報未確認",
+      "venue": "試聴室",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-06-03",
+      "date": "2017-06-03",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2017-04-29",
       "title": "NNMIEバンド",
       "date": "2017-04-29",
@@ -2100,6 +3157,369 @@
       "url": "",
       "performers": "NNMIEバンド",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-04-17",
+      "date": "2017-04-17",
+      "title": "公演情報未確認",
+      "venue": "ひかりのうま",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-03-25",
+      "date": "2017-03-25",
+      "title": "毛玉＆librarians Wインストア",
+      "venue": "more records",
+      "city": "",
+      "url": "",
+      "performers": "毛玉 / librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-02-17",
+      "date": "2017-02-17",
+      "title": "TPAMフリンジ 東京発、即興音楽の新しい波",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "池田若菜 / 内藤彩 / 山田光 / 滝沢朋恵 ほか",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-02-15",
+      "date": "2017-02-15",
+      "title": "公演情報未確認",
+      "venue": "FORESTLIMIT",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-01-25",
+      "date": "2017-01-25",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-01-21",
+      "date": "2017-01-21",
+      "title": "山田光＋上野翔＋粟国智彦＋Naked Under Leather",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 上野翔 / 粟国智彦 / Naked Under Leather",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2017-01-14",
+      "date": "2017-01-14",
+      "title": "毛玉の毛玉7「しあわせの魔法」リリースパーティー",
+      "venue": "渋谷7thFLOOR",
+      "city": "",
+      "url": "",
+      "performers": "毛玉 / 岸真由子 / 池田若菜 / 福岡宏紀 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-12-29",
+      "date": "2016-12-29",
+      "title": "忘年会コンサート 白組",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "池田謙 / Straytone / 山田光 / 黒澤勇人 / 伊達伯欣 / OnO / 徳永将豪 / 浦裕幸",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-12-21",
+      "date": "2016-12-21",
+      "title": "平井庸一グループ",
+      "venue": "吉祥寺メグ",
+      "city": "",
+      "url": "",
+      "performers": "平井庸一 / 中山拓海 / 山田光 / 土村和央 / 井村享志",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-12-18",
+      "date": "2016-12-18",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-12-15",
+      "date": "2016-12-15",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-12-11",
+      "date": "2016-12-11",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-12-06",
+      "date": "2016-12-06",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-11-20",
+      "date": "2016-11-20",
+      "title": "公演情報未確認",
+      "venue": "ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-10-31",
+      "date": "2016-10-31",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-10-19",
+      "date": "2016-10-19",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-09-23",
+      "date": "2016-09-23",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-09-18",
+      "date": "2016-09-18",
+      "title": "hikaru yamada＋マリ(mukuchi)",
+      "venue": "仙川タイニーカフェ",
+      "city": "",
+      "url": "",
+      "performers": "hikaru yamada / マリ(mukuchi)",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-09-17",
+      "date": "2016-09-17",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-09-04",
+      "date": "2016-09-04",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-08-31",
+      "date": "2016-08-31",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-08-30",
+      "date": "2016-08-30",
+      "title": "平井庸一グループ",
+      "venue": "吉祥寺メグ",
+      "city": "",
+      "url": "",
+      "performers": "平井庸一 / 山田光 / 三橋洋介 / 井谷享志",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-08-12",
+      "date": "2016-08-12",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-08-11",
+      "date": "2016-08-11",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-08-07",
+      "date": "2016-08-07",
+      "title": "集団即興",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "川和田遼 / 上野翔 / 岡田拓郎 / 山田光 / 池田陽子 / 池田若菜 / Gretchen Jude / 高島正志",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-07-30",
+      "date": "2016-07-30",
+      "title": "search for rain vol.4",
+      "venue": "阿佐ヶ谷 天",
+      "city": "",
+      "url": "",
+      "performers": "ffrond / 山田光ソロ",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-07-17",
+      "date": "2016-07-17",
+      "title": "平井庸一グループ",
+      "venue": "吉祥寺メグ",
+      "city": "",
+      "url": "",
+      "performers": "平井庸一 / 森川拓哉 / 山田光 / 蛯子健太郎 / 井谷享志",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-07-10",
+      "date": "2016-07-10",
+      "title": "Lily JAPAN TOUR",
+      "venue": "Circus Tokyo",
+      "city": "",
+      "url": "",
+      "performers": "10,10,10 / butaji / hikaru yamada",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-07-08",
+      "date": "2016-07-08",
+      "title": "公演情報未確認",
+      "venue": "Jicoo",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-06-13",
+      "date": "2016-06-13",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-06-12",
+      "date": "2016-06-12",
+      "title": "hikaru yamada＋mukuchi",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "hikaru yamada / mukuchi",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-06-11",
+      "date": "2016-06-11",
+      "title": "入江陽トリオ（ゲスト出演）",
+      "venue": "京都 UrBANGUILD",
+      "city": "",
+      "url": "",
+      "performers": "入江陽トリオ / 山田光 / 中川裕貴、バンド",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-05-27",
+      "date": "2016-05-27",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -2120,6 +3540,72 @@
       ]
     },
     {
+      "id": "archive-2016-03-19",
+      "date": "2016-03-19",
+      "title": "岡田拓郎バンドLIVE",
+      "venue": "GARAGE",
+      "city": "",
+      "url": "",
+      "performers": "岡田拓郎 / 池田若菜 / 安藤暁彦 / 山田光 / 五野上欽也 / 増村和彦",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-02-27",
+      "date": "2016-02-27",
+      "title": "ソロ3組",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "滝沢朋恵 / 山田光 / 杉本拓",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-02-21",
+      "date": "2016-02-21",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-02-19",
+      "date": "2016-02-19",
+      "title": "恵比寿映像祭",
+      "venue": "恵比寿映像祭",
+      "city": "",
+      "url": "",
+      "performers": "入江陽 / 山田光 / 銅金裕司作品",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-02-16",
+      "date": "2016-02-16",
+      "title": "10,10,10＋hikaru yamada",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "10,10,10 / hikaru yamada",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-02-12",
+      "date": "2016-02-12",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2016-02-06",
       "title": "POWER",
       "date": "2016-02-06",
@@ -2127,6 +3613,39 @@
       "city": "",
       "url": "",
       "performers": "hikaru yamada and the librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2016-01-05",
+      "date": "2016-01-05",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-12-27",
+      "date": "2015-12-27",
+      "title": "THE青春 ミュージカル",
+      "venue": "沼袋 中野区障害者福祉会館音楽室",
+      "city": "",
+      "url": "",
+      "performers": "THE青春 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-12-05",
+      "date": "2015-12-05",
+      "title": "Chu＋山田光",
+      "venue": "下北沢アポロ",
+      "city": "",
+      "url": "",
+      "performers": "Chu / 山田光",
       "status": "告知のみ",
       "attachments": []
     },
@@ -2148,6 +3667,28 @@
       ]
     },
     {
+      "id": "archive-2015-11-28",
+      "date": "2015-11-28",
+      "title": "山田光＋黒澤勇人＋大蔵雅彦＋杉本拓",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 黒澤勇人 / 大蔵雅彦 / 杉本拓",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-11-04",
+      "date": "2015-11-04",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2015-11-01",
       "title": "毛玉 ゲスト",
       "date": "2015-11-01",
@@ -2156,6 +3697,105 @@
       "url": "",
       "performers": "毛玉 / 山田光 / 空気公団（共演イベント）",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-09-12",
+      "date": "2015-09-12",
+      "title": "Joachim Badenhorst＋中村としまる＋大上流一＋山田光",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "Joachim Badenhorst / 中村としまる / 大上流一 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-08-27",
+      "date": "2015-08-27",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-08-22",
+      "date": "2015-08-22",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-08-14",
+      "date": "2015-08-14",
+      "title": "ラヴラヴ企画33「私のサンクラ」",
+      "venue": "下北沢THREE",
+      "city": "",
+      "url": "",
+      "performers": "ワニウエイブ / ermhoi / 田島ハルコ / 10,10,10 / Many Boys / 山田光 / アナーキー吉田 / killdisco",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-07-25",
+      "date": "2015-07-25",
+      "title": "公演情報未確認",
+      "venue": "なってるハウス",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-07-24",
+      "date": "2015-07-24",
+      "title": "hikaru yamada / ermhoi / 10,10,10",
+      "venue": "荻窪 velvet sun",
+      "city": "",
+      "url": "",
+      "performers": "10,10,10 / ermhoi / hikaru yamada",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-07-22",
+      "date": "2015-07-22",
+      "title": "公演情報未確認",
+      "venue": "試聴室",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-07-04",
+      "date": "2015-07-04",
+      "title": "Ftarri 3周年記念 その1",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "大蔵雅彦 / 池田陽子 / Leo Dupreix / ffrond / 杉本拓 / 山田光 / 高岡大祐",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-06-13",
+      "date": "2015-06-13",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     },
     {
@@ -2176,6 +3816,28 @@
       ]
     },
     {
+      "id": "archive-2015-04-10",
+      "date": "2015-04-10",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-04-05",
+      "date": "2015-04-05",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
       "id": "archive-2015-03-31",
       "title": "トリオ",
       "date": "2015-03-31",
@@ -2184,6 +3846,1568 @@
       "url": "",
       "performers": "本田祥康 (g) / 山田光 (sax,electronics) / 山岸直人 (per)",
       "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-03-05",
+      "date": "2015-03-05",
+      "title": "絹に泥 vol.13",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "梅原貴久 / 谷保典 / 金子由布樹 / 山田光 / Dave McMahon / Boring Machine",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-03-02",
+      "date": "2015-03-02",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-03-01",
+      "date": "2015-03-01",
+      "title": "デュオ＆カルテット",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "大蔵雅彦 / 杉本拓 / 山田光 / 黒澤勇人",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-02-25",
+      "date": "2015-02-25",
+      "title": "Taiko Super Kicks 低い午後",
+      "venue": "渋谷WWW",
+      "city": "",
+      "url": "",
+      "performers": "librarians / 毛玉 / ラッキーオールドサン / ケバブジョンソン",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-02-18",
+      "date": "2015-02-18",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-02-17",
+      "date": "2015-02-17",
+      "title": "Sotto.",
+      "venue": "吉祥寺フォックスホール",
+      "city": "",
+      "url": "",
+      "performers": "本田祥康 / 山田光 / 山岸直人",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-02-04",
+      "date": "2015-02-04",
+      "title": "librarians",
+      "venue": "吉祥寺warp",
+      "city": "",
+      "url": "",
+      "performers": "librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-01-29",
+      "date": "2015-01-29",
+      "title": "Sotto.",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "本田祥康 / 山田光 / 山岸直人",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-01-18",
+      "date": "2015-01-18",
+      "title": "ライブラリアンズのラストパーティー",
+      "venue": "駒込ラグロット",
+      "city": "",
+      "url": "",
+      "performers": "librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2015-01-08",
+      "date": "2015-01-08",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-12-28",
+      "date": "2014-12-28",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-12-24",
+      "date": "2014-12-24",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-12-18",
+      "date": "2014-12-18",
+      "title": "Ftarri Christmas",
+      "venue": "水道橋 Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "發展（池田若菜、吉田ヨウヘイ、岡田拓郎） / 山田光 / 滝沢朋恵",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-12-12",
+      "date": "2014-12-12",
+      "title": "POWER SOCIETY",
+      "venue": "南池袋ミュージックオルグ",
+      "city": "",
+      "url": "",
+      "performers": "POWER / 入江陽 / hikaru yamada",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-11-25",
+      "date": "2014-11-25",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-11-24",
+      "date": "2014-11-24",
+      "title": "岡田バンド",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "岡田拓郎 / 増村和彦 / 水谷貴次 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-10-18",
+      "date": "2014-10-18",
+      "title": "ライブラリアンズ企画",
+      "venue": "渋谷Lamafa",
+      "city": "",
+      "url": "",
+      "performers": "librarians / ermhoi / 中川裕貴",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-10-10",
+      "date": "2014-10-10",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-09-21",
+      "date": "2014-09-21",
+      "title": "山田光＋山㟁直人",
+      "venue": "四谷喫茶茶会記",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 山㟁直人 / The Jist",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-09-07",
+      "date": "2014-09-07",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-08-30",
+      "date": "2014-08-30",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-08-29",
+      "date": "2014-08-29",
+      "title": "genre music → genre music 発売記念",
+      "venue": "下北沢mona records",
+      "city": "",
+      "url": "",
+      "performers": "librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-08-20",
+      "date": "2014-08-20",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-08-17",
+      "date": "2014-08-17",
+      "title": "CAR SOCIETY vol.2",
+      "venue": "南池袋ミュージックオルグ",
+      "city": "",
+      "url": "",
+      "performers": "MCビル風 / マーライオン / 10,10,10 / レコード水越 / DJ季節感 / DJ富士そばマン / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-08-02",
+      "date": "2014-08-02",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-08-01",
+      "date": "2014-08-01",
+      "title": "Xavier Charles / Guylaine Cosseron / Frédéric Blondy セッション",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "Xavier Charles / Guylaine Cosseron / Frédéric Blondy / 大蔵雅彦 / 山田光 / 黒澤勇人",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-07-26",
+      "date": "2014-07-26",
+      "title": "genre music → genre music レコ発 vol.1",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-07-22",
+      "date": "2014-07-22",
+      "title": "公演情報未確認",
+      "venue": "ピットイン",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-07-20",
+      "date": "2014-07-20",
+      "title": "Fragments vol.34",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 長沢哲",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-07-19",
+      "date": "2014-07-19",
+      "title": "librarians インストア",
+      "venue": "吉祥寺タワーレコード",
+      "city": "",
+      "url": "",
+      "performers": "librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-07-02",
+      "date": "2014-07-02",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-06-15",
+      "date": "2014-06-15",
+      "title": "POWER vol.2",
+      "venue": "西麻布bullets",
+      "city": "",
+      "url": "",
+      "performers": "10,10,10 / librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-06-07",
+      "date": "2014-06-07",
+      "title": "CAR SOCIETY vol.1",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "MCビル風 / DJレコード水越 / KOITAMA / SHOT-ARROW / eBi / Z.I.O-RAMA / 椎野 / deadheadsat / DJ季節感 / hikaru yamada",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-06-05",
+      "date": "2014-06-05",
+      "title": "Mosi-Mosi",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "荒井康太 / 山田光 / 加藤一平",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-05-31",
+      "date": "2014-05-31",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-05-21",
+      "date": "2014-05-21",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-05-01",
+      "date": "2014-05-01",
+      "title": "Mosi-Mosi",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "荒井康太 / 山田光 / 本田祥康",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-04-10",
+      "date": "2014-04-10",
+      "title": "ラヴラヴ企画32「四月怪談」",
+      "venue": "南池袋ミュージックオルグ",
+      "city": "",
+      "url": "",
+      "performers": "librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-04-05",
+      "date": "2014-04-05",
+      "title": "公演情報未確認",
+      "venue": "ミュージックオルグ",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-03-30",
+      "date": "2014-03-30",
+      "title": "公演情報未確認",
+      "venue": "ミュージックオルグ",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-03-21",
+      "date": "2014-03-21",
+      "title": "Organized solo ~ Free Improvization",
+      "venue": "大崎 l-e",
+      "city": "",
+      "url": "",
+      "performers": "かみむら泰一 / 伊藤匠 / 古池寿浩 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-03-07",
+      "date": "2014-03-07",
+      "title": "松本崇史・山田光インプロセッション",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "松本崇史 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-03-03",
+      "date": "2014-03-03",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-03-02",
+      "date": "2014-03-02",
+      "title": "librarians ワンマン／山田光ソロ",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-02-09",
+      "date": "2014-02-09",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-02-04",
+      "date": "2014-02-04",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-02-02",
+      "date": "2014-02-02",
+      "title": "公演情報未確認",
+      "venue": "試聴室",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-01-31",
+      "date": "2014-01-31",
+      "title": "公演情報未確認",
+      "venue": "Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-01-25",
+      "date": "2014-01-25",
+      "title": "トリオ即興演奏",
+      "venue": "水道橋 Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "村山政二朗 / 中村ゆい / 浦裕幸 / 山口晋似郎 / 山田光 / 黒澤勇人",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-01-13",
+      "date": "2014-01-13",
+      "title": "《《》》レコーディングライブ",
+      "venue": "神保町試聴室",
+      "city": "",
+      "url": "",
+      "performers": "大島輝之 / 中田粥 / 竹下勇馬 / 石原雄治 / 入江陽 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2014-01-03",
+      "date": "2014-01-03",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-12-28",
+      "date": "2013-12-28",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-12-24",
+      "date": "2013-12-24",
+      "title": "公演情報未確認",
+      "venue": "ミュージックオルグ",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-12-23",
+      "date": "2013-12-23",
+      "title": "HOMEWORK vol.2",
+      "venue": "南池袋ミュージックオルグ",
+      "city": "",
+      "url": "",
+      "performers": "MCビル風 / VOLO / MCKOMICKLINICK / プンクボイ / librarians / DJレコード水越",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-12-14",
+      "date": "2013-12-14",
+      "title": "廃病院パーティー vol.2",
+      "venue": "初台玉井病院",
+      "city": "",
+      "url": "",
+      "performers": "黒澤勇人 / 山田光 / yama yuki",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-12-13",
+      "date": "2013-12-13",
+      "title": "入江陽「水」発売記念 Part2",
+      "venue": "下北沢mona records",
+      "city": "",
+      "url": "",
+      "performers": "入江陽 / バラバラばんばん / librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-11-30",
+      "date": "2013-11-30",
+      "title": "山田光＋黒澤勇人＋大蔵雅彦",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 黒澤勇人 / 大蔵雅彦 / 發展",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-11-29",
+      "date": "2013-11-29",
+      "title": "librarians",
+      "venue": "下北沢mona records",
+      "city": "",
+      "url": "",
+      "performers": "librarians / 荒井康太 / 横山祐太 / ふるえるゆびさき",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-11-27",
+      "date": "2013-11-27",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-11-24",
+      "date": "2013-11-24",
+      "title": "外語祭",
+      "venue": "東京外国語大学",
+      "city": "",
+      "url": "",
+      "performers": "librarians / deadheadsat / 毛玉 / MCビル風",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-11-23",
+      "date": "2013-11-23",
+      "city": "",
+      "url": "",
+      "attachments": [],
+      "title": "外語祭 集団即興",
+      "venue": "東京外国語大学",
+      "performers": "山田光 / 福岡宏紀 / 森順治 / 白石美徳 / 荒井康太 / 並木蔦谷 / 黒澤勇人 / zaiden / 池田若菜 / yama yuki",
+      "status": "告知のみ"
+    },
+    {
+      "id": "archive-2013-11-22",
+      "date": "2013-11-22",
+      "title": "外語祭",
+      "venue": "東京外国語大学221教室",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 瀧田真奈美 / ゲタゲタ",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-11-20",
+      "date": "2013-11-20",
+      "title": "外語祭",
+      "venue": "東京外国語大学221教室",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 荒井康太 / 穴迫楓 / さがやままこと / deadheadsat",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-11-16",
+      "date": "2013-11-16",
+      "title": "とがしひろき＋岡田拓郎＋山田光",
+      "venue": "黄金町試聴室その2",
+      "city": "",
+      "url": "",
+      "performers": "とがしひろき / 岡田拓郎 / 山田光 / kinzichi",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-11-03",
+      "date": "2013-11-03",
+      "title": "山田黒澤高島トリオ＋横山祐太",
+      "venue": "水道橋Ftarri",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 黒澤勇人 / 高島正志 / 横山祐太",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-10-18",
+      "date": "2013-10-18",
+      "title": "librarians",
+      "venue": "下北沢mona records",
+      "city": "",
+      "url": "",
+      "performers": "librarians / 丸い月の下 / あくビリー / toomey",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-10-09",
+      "date": "2013-10-09",
+      "title": "松本崇史・山田光 ジャムセッション",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "松本崇史 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-10-03",
+      "date": "2013-10-03",
+      "title": "4周年記念ライブ・8日目",
+      "venue": "三鷹 おんがくのじかん",
+      "city": "",
+      "url": "",
+      "performers": "影山朋子 / 田井中圭 / 山田光 / 白石美徳 / 松浦湊 / アベミキ",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-09-24",
+      "date": "2013-09-24",
+      "title": "関西ツアー最終日",
+      "venue": "姫路 layla",
+      "city": "",
+      "url": "",
+      "performers": "影山朋子 / 山田光 / 田井中圭 / 白石美徳",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-09-22",
+      "date": "2013-09-22",
+      "title": "ふらしょこ*バンド",
+      "venue": "大阪 common cafe",
+      "city": "",
+      "url": "",
+      "performers": "田中ゆうこ / 影山朋子 / 有本羅人 / 山田光 / 田井中圭",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-09-21",
+      "date": "2013-09-21",
+      "title": "即興演奏トリオ",
+      "venue": "大阪天満 bamboo club",
+      "city": "",
+      "url": "",
+      "performers": "白石美徳 / 田井中圭 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-09-20",
+      "date": "2013-09-20",
+      "title": "影山朋子うたものバンド",
+      "venue": "神戸元町 theater jazzy",
+      "city": "",
+      "url": "",
+      "performers": "影山朋子 / 田井中圭 / 山田光 / 白石美徳 / SPIRAL for PEACE",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-09-19",
+      "date": "2013-09-19",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-09-12",
+      "date": "2013-09-12",
+      "title": "入江陽 presents",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-09-08",
+      "date": "2013-09-08",
+      "title": "影山朋子うたものバンド",
+      "venue": "下北沢mona records",
+      "city": "",
+      "url": "",
+      "performers": "影山朋子 / 田井中圭 / 山田光 / 白石美徳",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-08-25",
+      "date": "2013-08-25",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-08-24",
+      "date": "2013-08-24",
+      "title": "librarians / SUTT / 横山祐太",
+      "venue": "東京倶楽部千駄ヶ谷",
+      "city": "",
+      "url": "",
+      "performers": "librarians / SUTT / 横山祐太",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-08-08",
+      "date": "2013-08-08",
+      "title": "passing #6",
+      "venue": "小岩BUSHBASH",
+      "city": "",
+      "url": "",
+      "performers": "谷口圭祐 / 久恒亮 / 大沼志朗 / 雨宮拓 / 白石美徳 / 山田光 / 広沢哲",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-08-07",
+      "date": "2013-08-07",
+      "title": "松本崇史・山田光 セッション",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "松本崇史 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-08-02",
+      "date": "2013-08-02",
+      "title": "映画研究会 上映会＋ライブ",
+      "venue": "東京外国語大学 学生会館大集会室",
+      "city": "",
+      "url": "",
+      "performers": "荒井康太 / 坪内敦 / 山田光 / マシュマロウズ / deadheadsat / 森田エリン",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-07-30",
+      "date": "2013-07-30",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-07-29",
+      "date": "2013-07-29",
+      "title": "ライブラリアンズのパーティー vol.3",
+      "venue": "新宿御苑パペラ",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 穴迫楓 / 高澤瑛 / 白石美徳 / 入江陽アンサンブル / deadheadsat",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-07-28",
+      "date": "2013-07-28",
+      "title": "公演情報未確認",
+      "venue": "野方区民ホール",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-07-20",
+      "date": "2013-07-20",
+      "title": "山田光＋yama yuki",
+      "venue": "三鷹おんがくのじかん",
+      "city": "",
+      "url": "",
+      "performers": "入江陽 / 山田光 / yama yuki / fragola*ciocolata",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-06-29",
+      "date": "2013-06-29",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-06-24",
+      "date": "2013-06-24",
+      "title": "本田祥康＋山田光＋服部正嗣",
+      "venue": "下北沢アポロ",
+      "city": "",
+      "url": "",
+      "performers": "本田祥康 / 山田光 / 服部正嗣 / Darren Moore / Brian O’Reilly / 野本直輝 / Dave Skipper",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-06-21",
+      "date": "2013-06-21",
+      "title": "即興演奏",
+      "venue": "高円寺 art bar天",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / おちょこ / ほりごめみほ",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-06-16",
+      "date": "2013-06-16",
+      "title": "ライブラリアンズのパーティー vol.2",
+      "venue": "駒込ラグロット",
+      "city": "",
+      "url": "",
+      "performers": "librarians / deadheadsat / MCビル風",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-06-07",
+      "date": "2013-06-07",
+      "title": "映画研究会ライブ＋上映会",
+      "venue": "東京外国語大学 学生会館 大集会室",
+      "city": "",
+      "url": "",
+      "performers": "deadheadsat / 山田光 / 穴迫楓 / 瀧田真奈美",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-06-05",
+      "date": "2013-06-05",
+      "title": "松本崇史・山田光 セッション",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "松本崇史 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-05-18",
+      "date": "2013-05-18",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-05-16",
+      "date": "2013-05-16",
+      "title": "でんたつふぜん vol.03",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "横山祐太 / 山田光 / 黒澤勇人 / 高島正志",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-04-24",
+      "date": "2013-04-24",
+      "title": "本田祥康＋山田光 DUO",
+      "venue": "下北沢アポロ",
+      "city": "",
+      "url": "",
+      "performers": "本田祥康 / 山田光 / AZMARI",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-04-12",
+      "date": "2013-04-12",
+      "title": "松本崇史・山田光 セッション",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "松本崇史 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-04-01",
+      "date": "2013-04-01",
+      "title": "映画研究会 新歓",
+      "venue": "東京外国語大学306教室",
+      "city": "",
+      "url": "",
+      "performers": "librarians / deadheadsat",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-03-26",
+      "date": "2013-03-26",
+      "title": "山田黒澤高島トリオ＋今井和雄",
+      "venue": "早稲田茶箱",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 黒澤勇人 / 高島正志 / 今井和雄",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-03-08",
+      "date": "2013-03-08",
+      "title": "Rainmaking Time",
+      "venue": "駒込ラグロット",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 黒澤勇人 / 高島正志 / 横川理彦 / librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-02-25",
+      "date": "2013-02-25",
+      "title": "松本崇史・山田光インプロセッション",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "松本崇史 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-02-20",
+      "date": "2013-02-20",
+      "title": "でんたつふぜん vol.02",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "高島正志 / 山田光 / 黒澤勇人",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-02-04",
+      "date": "2013-02-04",
+      "title": "ライブ",
+      "venue": "四谷喫茶茶会記",
+      "city": "",
+      "url": "",
+      "performers": "山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-02-03",
+      "date": "2013-02-03",
+      "city": "",
+      "url": "",
+      "attachments": [],
+      "title": "pre-bird watching vol.2",
+      "venue": "",
+      "performers": "山田光 / 奥田梨恵子 / Antti Virtaranta / 白石美徳 / 森田江鈴",
+      "status": "告知のみ"
+    },
+    {
+      "id": "archive-2013-02-02",
+      "date": "2013-02-02",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-01-19",
+      "date": "2013-01-19",
+      "title": "近況 vol.47",
+      "venue": "東京文化会館4F音楽鑑賞室",
+      "city": "",
+      "url": "",
+      "performers": "大井浩明 / 黒澤勇人 / 山田光 / 高島正志 / 後藤國彦 / しばてつ",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-01-13",
+      "date": "2013-01-13",
+      "title": "新年会ライブ",
+      "venue": "新宿御苑パペラ",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / neralt / 荒井康太 / 高島正志 / 白石美徳 / 入江陽 / 影山朋子 / 田井中圭 / 黒澤勇人",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-01-07",
+      "date": "2013-01-07",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-01-01",
+      "date": "2013-01-01",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-12-26",
+      "date": "2012-12-26",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-12-12",
+      "date": "2012-12-12",
+      "title": "公演情報未確認",
+      "venue": "七針",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-12-11",
+      "date": "2012-12-11",
+      "title": "ライブラリアンズのパーティー",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "librarians / 白石美徳 / 高澤瑛 / むんず",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-12-10",
+      "date": "2012-12-10",
+      "title": "Utku Tavil Japan tour",
+      "venue": "七針",
+      "city": "",
+      "url": "",
+      "performers": "Utku Tavil / 森順治 / 山田光 / 照内央晴 / 横山祐太 / 荒井康太 / Miya / 板垣朝子 / 岡本希輔",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-11-24",
+      "date": "2012-11-24",
+      "title": "外語祭",
+      "venue": "東京外国語大学",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 黒澤勇人 / 高島正志 / deadheadsat / librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-11-23",
+      "date": "2012-11-23",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-11-22",
+      "date": "2012-11-22",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-11-21",
+      "date": "2012-11-21",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-11-10",
+      "date": "2012-11-10",
+      "title": "librarians",
+      "venue": "日仏会館",
+      "city": "",
+      "url": "",
+      "performers": "librarians",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-10-18",
+      "date": "2012-10-18",
+      "title": "田井中圭企画",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "田井中圭 / 須郷史人 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-10-14",
+      "date": "2012-10-14",
+      "city": "",
+      "url": "",
+      "attachments": [],
+      "title": "シャンソンコンテスト",
+      "venue": "赤坂区民センターホール",
+      "performers": "librarians",
+      "status": "告知のみ"
+    },
+    {
+      "id": "archive-2012-10-09",
+      "date": "2012-10-09",
+      "title": "山田光＋黒澤勇人",
+      "venue": "東京外国語大学100教室",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / 黒澤勇人",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-10-05",
+      "date": "2012-10-05",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-09-24",
+      "date": "2012-09-24",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-09-09",
+      "date": "2012-09-09",
+      "title": "入江陽ワンマンライブ",
+      "venue": "東京倶楽部千駄ヶ谷店",
+      "city": "",
+      "url": "",
+      "performers": "入江陽 / 小杉岳 / 横田真哉 / 藤田吉彦 / 本間志功 / 田井中圭 / 山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-09-08",
+      "date": "2012-09-08",
+      "title": "インプロ旋衡風",
+      "venue": "梅ヶ丘Crazy Cats",
+      "city": "",
+      "url": "",
+      "performers": "狩俣道夫 / 小谷まゆみ / 須郷史人 / 山田光 / 吉本裕美子",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-08-30",
+      "date": "2012-08-30",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-08-29",
+      "date": "2012-08-29",
+      "title": "hikaru yamada and the librarians",
+      "venue": "南池袋ミュージックオルグ",
+      "city": "",
+      "url": "",
+      "performers": "みつばち涙 / hikaru yamada and the librarians / Yushi Inomata / 毛玉",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-08-23",
+      "date": "2012-08-23",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-08-19",
+      "date": "2012-08-19",
+      "title": "怪談 小泉八雲「耳なし芳一」reading live",
+      "venue": "会津若松 居酒屋 権兵衛",
+      "city": "",
+      "url": "",
+      "performers": "小峰さゆり / 高島正志 / 影山朋子 / 山田光 / dubsign",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-08-17",
+      "date": "2012-08-17",
+      "title": "Tokyo Improvised Session vol.5",
+      "venue": "江古田フライングティーポット",
+      "city": "",
+      "url": "",
+      "performers": "浅野廣太郎 / 安藤裕子 / 山田光 / 448",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-08-10",
+      "date": "2012-08-10",
+      "title": "ROOM FOR ENSEMBLE",
+      "venue": "八丁堀 七針",
+      "city": "",
+      "url": "",
+      "performers": "Antti Virtaranta / Rieko Okuda / 横山祐太 / 山田光 / 加藤一平 / 村田直哉 / 荒井康太 / 一樂誉志幸",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-08-02",
+      "date": "2012-08-02",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-08-01",
+      "date": "2012-08-01",
+      "title": "conference of birds watching vol.1",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-07-16",
+      "date": "2012-07-16",
+      "title": "公演情報未確認",
+      "venue": "野方区民ホール",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-06-29",
+      "date": "2012-06-29",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-06-26",
+      "date": "2012-06-26",
+      "title": "公演情報未確認",
+      "venue": "サラヴァ東京",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-06-12",
+      "date": "2012-06-12",
+      "title": "公演情報未確認",
+      "venue": "外大の大集会室",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-05-17",
+      "date": "2012-05-17",
+      "title": "公演情報未確認",
+      "venue": "試聴室",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-04-19",
+      "date": "2012-04-19",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-02-20",
+      "date": "2012-02-20",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2012-01-08",
+      "date": "2012-01-08",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2011-04-16",
+      "date": "2011-04-16",
+      "title": "公演情報未確認",
+      "venue": "ラグロット",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2011-01-14",
+      "date": "2011-01-14",
+      "title": "山田光ソロ＋ニコライ・ルバノフ",
+      "venue": "гэз",
+      "city": "",
+      "url": "",
+      "performers": "山田光 / ニコライ・ルバノフ",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2010-10-25",
+      "date": "2010-10-25",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
+      "attachments": []
+    },
+    {
+      "id": "archive-2010-10-10",
+      "date": "2010-10-10",
+      "title": "公演情報未確認",
+      "venue": "",
+      "city": "",
+      "url": "",
+      "performers": "",
+      "status": "要確認",
       "attachments": []
     }
   ]

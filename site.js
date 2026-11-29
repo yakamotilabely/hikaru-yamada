@@ -2,6 +2,7 @@
 'use strict';
 const page = document.body.dataset.page;
 let data;
+let selectedLiveYear = null;
 let lang = sessionStorage.getItem('hy-lang') === 'ja' ? 'ja' : 'en';
 const t = (en,ja) => lang === 'ja' ? ja : en;
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -54,9 +55,20 @@ function render(){
   } else if(page==='live'||page==='pastLive'){
     const live=(data[page]||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
     const entry=x=>`<article class="project live-entry"><h3>${e(x.date)} — ${e(x.title)}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${x.performers?`<p class="live-performers">${e(x.performers)}</p>`:''}${x.status==='告知のみ'?`<p class="live-status">${t('Announcement record','告知記録')}</p>`:''}${x.status==='中止'||x.status==='出演辞退'?`<p class="live-status">${e(x.status)}</p>`:''}${x.url?link(x.url,t('Details','詳細')):''}${renderAttachments(x.attachments)}</article>`;
-    const years=[...new Set(live.map(x=>String(x.date||'').slice(0,4)))];
-    c.innerHTML=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>${page==='pastLive'&&live.length?`<p class="muted">${t('Archive compiled from announcements and event materials; attendance is not independently verified for all entries.','告知・公演資料をもとにした記録です。一部の公演は出演実績未確認です。')}</p><div class="live-years">${years.map(y=>`<a href="#year-${e(y)}">${e(y)}</a>`).join(' ')}</div>${years.map(y=>`<section id="year-${e(y)}"><h3 class="live-year">${e(y)}</h3>${live.filter(x=>String(x.date||'').slice(0,4)===y).map(entry).join('')}</section>`).join('')}`:live.length?live.map(entry).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`}`;
-    if(page==='pastLive')c.querySelectorAll('.attachments figure img').forEach(img=>{const a=document.createElement('a');a.href=img.src;a.target='_blank';a.rel='noopener noreferrer';img.replaceWith(a);a.append(img);});
+    const years=[...new Set(live.map(x=>String(x.date||'').slice(0,4)))].filter(y=>/^\d{4}$/.test(y));
+    if(page==='pastLive' && years.length){
+      if(!years.includes(selectedLiveYear)) selectedLiveYear=years[0];
+      c.innerHTML=`<h2>${t('Past Live','過去のライブ')}</h2><p class="muted">${t('Announcement records and unverified archive candidates are separated.','告知記録と未精査の公演候補を区別して掲載しています。')}</p><label for="live-year-select">${t('Year','年を選択')}</label> <select id="live-year-select">${years.map(y=>`<option value="${e(y)}" ${y===selectedLiveYear?'selected':''}>${e(y)}</option>`).join('')}</select><div id="live-year-content"></div>`;
+      const drawYear=()=>{
+        const subset=live.filter(x=>String(x.date||'').slice(0,4)===selectedLiveYear);
+        const known=subset.filter(x=>x.status!=='要確認'), pending=subset.filter(x=>x.status==='要確認');
+        const target=document.getElementById('live-year-content');
+        target.innerHTML=`<h3 class="live-year">${e(selectedLiveYear)} <span class="live-status">${known.length} ${t('records','件')}</span></h3>${known.map(entry).join('')||`<p class="muted">${t('No reviewed records yet.','整理済みの記録はまだありません。')}</p>`}${pending.length?`<details class="live-pending"><summary>${t('Unverified candidates','未精査の候補')} (${pending.length})</summary><p class="muted">${t('Dates and venues may be incorrect; these are not confirmed appearances.','日付・会場に誤りがある可能性があり、出演実績ではありません。')}</p>${pending.map(x=>`<article class="project"><h3>${e(x.date)}${x.title&&x.title!=='公演情報未確認'?' — '+e(x.title):''}</h3>${x.venue?`<p>${t('Possible venue: ','会場候補：')}${e(x.venue)}</p>`:''}${x.performers?`<p>${e(x.performers)}</p>`:''}</article>`).join('')}</details>`:''}`;
+        target.querySelectorAll('.attachments figure img').forEach(img=>{const a=document.createElement('a');a.href=img.src;a.target='_blank';a.rel='noopener noreferrer';img.replaceWith(a);a.append(img);});
+      };
+      document.getElementById('live-year-select').onchange=ev=>{selectedLiveYear=ev.target.value;drawYear();}; drawYear();
+    }else c.innerHTML=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>${live.length?live.map(entry).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`}`;
+
   }
 }
 function setLang(l){lang=l;sessionStorage.setItem('hy-lang',lang);render();}
