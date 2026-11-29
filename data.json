@@ -2349,7 +2349,26 @@
     }
   ],
   "news": [],
-  "blog": [],
+  "blog": [
+    {
+      "id": "us1dcu3r",
+      "title": "test",
+      "date": "2026-11-29",
+      "outlet": "",
+      "url": "",
+      "body": {
+        "ja": "chat gpt proの無料期間にいろいろと自分に必要なアプリやシンセ関連のツール、サイトを作っていました。それと1952年以前のリーコニッツの研究をしたり。\ntest",
+        "en": ""
+      },
+      "attachments": [
+        {
+          "type": "youtube",
+          "src": "https://youtu.be/L_YgSn9dv14?si=_whh9QLo2gk5pIII",
+          "caption": ""
+        }
+      ]
+    }
+  ],
   "pastLive": [
     {
       "id": "archive-2026-07-18",
