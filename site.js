@@ -48,7 +48,7 @@ function render(){
     draw();
   } else if(['media','news','blog'].includes(page)){
     const labels={media:t('Media / Press','メディア掲載・出演'),news:t('News','ニュース'),blog:t('Blog','ブログ')};
-    const list=(data[page]||[]).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+    const list=(data[page]||[]).filter(x=>!String(x.id).startsWith('live-archive-images-')).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
     c.innerHTML=`<h2>${labels[page]}</h2>${list.length?list.map(x=>`<article class="project"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}${renderAttachments(x.attachments)}</article>`).join(''):`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`}`;
   } else if(page==='projects'){
     c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}${renderAttachments(x.attachments)}</section>`).join('')}`;
@@ -63,7 +63,9 @@ function render(){
         const subset=live.filter(x=>String(x.date||'').slice(0,4)===selectedLiveYear);
         const known=subset.filter(x=>x.status!=='要確認'), pending=subset.filter(x=>x.status==='要確認');
         const target=document.getElementById('live-year-content');
-        target.innerHTML=`<h3 class="live-year">${e(selectedLiveYear)} <span class="live-status">${known.length} ${t('records','件')}</span></h3>${known.map(entry).join('')||`<p class="muted">${t('No reviewed records yet.','整理済みの記録はまだありません。')}</p>`}${pending.length?`<details class="live-pending"><summary>${t('Unverified candidates','未精査の候補')} (${pending.length})</summary><p class="muted">${t('Dates and venues may be incorrect; these are not confirmed appearances.','日付・会場に誤りがある可能性があり、出演実績ではありません。')}</p>${pending.map(x=>`<article class="project"><h3>${e(x.date)}${x.title&&x.title!=='公演情報未確認'?' — '+e(x.title):''}</h3>${x.venue?`<p>${t('Possible venue: ','会場候補：')}${e(x.venue)}</p>`:''}${x.performers?`<p>${e(x.performers)}</p>`:''}</article>`).join('')}</details>`:''}`;
+        target.innerHTML=`<h3 class="live-year">${e(selectedLiveYear)} <span class="live-status">${known.length} ${t('records','件')}</span></h3>${known.map(entry).join('')||`<p class="muted">${t('No reviewed records yet.','整理済みの記録はまだありません。')}</p>`}${pending.length?`<details class="live-pending"><summary>${t('Unverified candidates','未精査の候補')} (${pending.length})</summary><p class="muted">${t('Dates and venues may be incorrect; these are not confirmed appearances.','日付・会場に誤りがある可能性があり、出演実績ではありません。')}</p>${pending.map(x=>`<article class="project"><h3>${e(x.date)}${x.title&&x.title!=='公演情報未確認'?' — '+e(x.title):''}</h3>${x.venue?`<p>${t('Possible venue: ','会場候補：')}${e(x.venue)}</p>`:''}${x.performers?`<p>${e(x.performers)}</p>`:''}${renderAttachments(x.attachments)}</article>`).join('')}</details>`:''}`;
+        const gallery=(data.media||[]).filter(x=>x.id==='live-archive-images-'+selectedLiveYear).flatMap(x=>x.attachments||[]);
+        if(gallery.length)target.insertAdjacentHTML('beforeend',`<section class="project archive-gallery"><h3>${t('Archive images','アーカイブ画像')} (${gallery.length})</h3><p class="muted">${t('Images from posts in this year; event dates may differ.','この年の投稿画像です。公演日とは異なる場合があります。')}</p>${renderAttachments(gallery)}</section>`);
         target.querySelectorAll('.attachments figure img').forEach(img=>{const a=document.createElement('a');a.href=img.src;a.target='_blank';a.rel='noopener noreferrer';img.replaceWith(a);a.append(img);});
       };
       document.getElementById('live-year-select').onchange=ev=>{selectedLiveYear=ev.target.value;drawYear();}; drawYear();

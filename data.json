@@ -1572,7 +1572,782 @@
       "attachments": []
     }
   ],
-  "media": [],
+  "media": [
+    {
+      "id": "live-archive-images-2013",
+      "title": "2013 — Archive images",
+      "date": "2013-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2013/408915421396361216-BazBA9ZCMAACDzQ.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2013/408915535544340481-BazBA9ZCMAACDzQ.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2014",
+      "title": "2014 — Archive images",
+      "date": "2014-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2014/448681939877101568-BjnCmuMCIAErutS.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2014/456661269148217344-BlZRtvlCYAApbTu.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2014/457871807236681728-BlqvktLCQAA192J.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2014/468916430185193472-BoHjtM4IUAABkNM.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2014/543712768856051714-B4un4b4CQAAIQBP.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2015",
+      "title": "2015 — Archive images",
+      "date": "2015-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2015/553198732921950208-B61bUQeCUAEWHRG.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/557447817224937474-B7xu0hrCAAANlY-.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/557447817224937474-B7xu0iSCMAA0it2.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/557447817224937474-B7xu0jECMAArC4U.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/557447817224937474-B7xu0jKCUAAgfQp.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/596825427106078720-CEhZjrHUgAA7g7h.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/631795443781922816-CMSWm6aUEAEDl_C.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/655003012146987010-CRcJxENUkAA4isT.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/666203722716872704-CT7UwQUVEAA_Z2p.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/666204318249324544-CT7VS2XUsAAJlem.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/670114140472537088-CUqh97gU8AA_udV.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/670426668066934785-CU3VepEUYAARC3H.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/670947558936723456-CU-vP3bUsAAxXOt.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/672284693253849088-CVRvXT5UAAEMSbs.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/673482846619566080-CVixD8EUsAE_8IO.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2016",
+      "title": "2016 — Archive images",
+      "date": "2016-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2016/685485397829287937-CYMpHDjU0AAmSrT.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/691604092079067136-CZkQuJ8UMAAOfy2.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/695565670210097152-CaclSCOUEAALg4s.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/695565670210097152-CaclSmFUcAA_f58.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/698667165751193601-CbIqFaGVAAAHNSZ.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/748431330002628608-CmL0xVBUsAAgxHe.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/763533408953782272-CpidkkeUIAA_oD6.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/773837725333979136-Cr05Q-PVIAAVgqM.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/779211043469795328-CtBPuSCVUAAvswy.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/779211043469795328-CtBPwXYVYAAITAY.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/779211043469795328-CtBQH0lVUAEPw9C.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/779260886607212545-CtBPuSCVUAAvswy.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/779260886607212545-CtBPwXYVYAAITAY.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/779260886607212545-CtBQH0lVUAEPw9C.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/793730458664054784-CwPlmvDVMAAgMDJ.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/809057878371803140-CzpZ0YiVIAAP0dx.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/809057878371803140-CzpZxTGUAAAG5Nt.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2016/814380870370889730-C01DEpyVEAAAZgS.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2017",
+      "title": "2017 — Archive images",
+      "date": "2017-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2017/829497851558236160-C4JnLmIVcAAz0FV.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/843490963158851585-C7RL7jxU0AA4c8a.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/843490963158851585-C7RL9l0VoAAbNuA.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/848187360940498945-C8VdeWJUQAEY3OR.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/853149674680668160-C9XdmkmUwAIjnmf.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/868103260275527682-DAwfTs4V0AAPWR3.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/932220796629479424-DO_p1QjUQAAM5cR.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/932220796629479424-DO_p2zGUEAAMT1y.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/935138440877785091-DPpHcKoU8AAL039.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/936372345391824896-DP6ppT9UEAAVGnl.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/936372345391824896-DP6pq5_UEAAWjuM.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/937896520988344321-DQQT5o_VwAA0oQY.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2017/937896520988344321-DQQT5pAUEAAfyVU.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2018",
+      "title": "2018 — Archive images",
+      "date": "2018-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2018/1017757762967597056-Dh_NReCVQAE2G6Q.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1020683769722810368-DioydhUVMAAM1YY.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1027873648504233984-DkO9oSoUcAciO0-.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1032970863283331072-DlXZcc_U0AA3qoB.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1049121748392718336-Do86lWpUUAAfjkd.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1053441193332199424-Dp6TJ4SU8AAzCvr.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1068885270764838916-DtVxaNuU0AAr1b0.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1068885270764838916-DtVxaNwUUAA3saI.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1068885270764838916-DtVxaNyV4AEQy1C.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1071046693171286018-Dt0fSMtUcAEKYRU.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/966549342457757696-DWne9VFUMAALkLm.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/996759272607305728-DdUzQqYV4AAN3VH.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2019",
+      "title": "2019 — Archive images",
+      "date": "2019-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2019/1098955974163877888-D0BGoIUUYAAN9np.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1104038804338307073-D1JVbcTUYAAF-to.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1109800519881486336-D2bNr8oUgAEq5jp.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1119620244983566336-D4mwq7NU4AAsMgk.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1119620244983566336-D4mwq7OUYAMvMm8.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1121925857793073153-D5HhnJLUEAACPT1.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1123405415234977793-D5cjRJrUEAgc9fy.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1124334764008169472-D5pweX1VUAA233V.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1124597556548235265-D5tffyYUIAEOoNb.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1132251061639454721-D7aQVonVsAAnhUk.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1160747189313798144-EBXQDyoUwAU-h7D.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1178985859581788160-EE1AklCUEAI-iW1.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2019/1178985859581788160-EE1AklCVUAAAx8-.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2021",
+      "title": "2021 — Archive images",
+      "date": "2021-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2021/1389638730567147521-E0j9CFyVkAAaDq9.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2021/1448633343927472134-FBqUQg3VcAAeQb3.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2021/1448633343927472134-FBqUQg3VcAYVIcd.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2021/1453699647394881544-FCi5EXIVcAgHJn1.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2022",
+      "title": "2022 — Archive images",
+      "date": "2022-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2022/1498509963958026240-DpWxtnbUYAEua9Z.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2022/1505534062697807875-FOSdlNgVcAASb2T.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2022/1515236822347321345-FQXtNn8aMAUymmT.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2022/1515236850126188544-FQW9ZAPaMAIDuVg.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2022/1570067124160438274-Fcn_ugraAAcz9JL.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2023",
+      "title": "2023 — Archive images",
+      "date": "2023-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2023/1634626010913316865-Fq9bsV1aUAAPDb-.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1677127625750499331-F0ZarnXakAQp5Fx.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1684071852912832513-F18GbGVaUAAvnwA.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1688888893914173440-F3Ajf0EbMAACjAl.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1689276779104489472-F3GD7lVWQAIsffR.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1689382362952642562-F3HkTgIbAAAKzKH.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1690884346562146304-D7gH2BwVUAI43RV.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1696434010510217447-F4rxvTNa8AATcME.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1701603969121026167-F51PkUwakAA1hvq.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1705385144079798447-F6q-vssaUAAa7T2.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1705476393948307492-F6sRvIta8AAGP3P.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1712269708999987599-F8M0Nv2bAAA7pQy.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1716824346277421271-F9NiJKQagAAmaPm.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2023/1733314804008521998-FPyvQaUaQAkNAkd.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2024",
+      "title": "2024 — Archive images",
+      "date": "2024-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2024/1775673663276396980-DboghEzVAAAFabE.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2024/1780223800006811854-GLSgGzeaUAArPWC.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2024/1780435427654271096-GLVglTDbUAEq3Jl.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2024/1784373546803941884-GMNdX__boAAUbFy.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2025",
+      "title": "2025 — Archive images",
+      "date": "2025-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2025/1879176241359851538-GhQs1PKa0AARd5t.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1907229415953879100-GnfXCwObYAAyBMs.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1923006039575683359-Gq_jzCAXYCE0vy_.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1927722113202327614-GsClCwsbsAAE8Y0.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1962064797698076978-GzqnhjzasAAYJL0.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1970255115572691452-G1ctQwRbkAAaZut.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1970255115572691452-G1ctQwXaMAAiaZ0.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1970255115572691452-G1ctQwXaUAAkCB5.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1970255115572691452-G1ctQwebAAAnmPC.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1971224445240082702-G1syJ4naAAUX826.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1982381677969395828-G3-3qS1XoAAPRAg.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1982381677969395828-G3-3qS4XIAAl370.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1982381677969395828-G3-3qS7WAAASLmE.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1982381677969395828-G3-3qSyWcAAiIEL.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2025/1993995792550646126-G6wNZa3bEAAKsC7.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
+      "id": "live-archive-images-2026",
+      "title": "2026 — Archive images",
+      "date": "2026-01-01",
+      "outlet": "Live Archive",
+      "url": "",
+      "body": {
+        "en": "Images from posts in this year; event dates may differ.",
+        "ja": "この年の投稿に含まれる画像です。公演日とは異なる場合があります。"
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2026/2090327375942930588-HQJVUkLawAAzzeU.jpg",
+          "caption": ""
+        }
+      ]
+    }
+  ],
   "news": [],
   "blog": [],
   "pastLive": [
@@ -1800,12 +2575,12 @@
     {
       "id": "archive-2025-04-30",
       "date": "2025-04-30",
-      "title": "公演情報未確認",
+      "title": "ライブ",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "椿三期＋細井徳太郎＋山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2066,6 +2841,11 @@
           "type": "image",
           "src": "assets/live/2024/1745443388307165642-GDkPgBGbYAAsWnE.jpg",
           "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2024/1749438993844830623-GDkPgBGbYAAsWnE.jpg",
+          "caption": ""
         }
       ]
     },
@@ -2149,12 +2929,12 @@
     {
       "id": "archive-2023-11-06",
       "date": "2023-11-06",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "Currents",
+      "venue": "CON TON TON VIVO",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "平井庸一＋大藏雅彦＋山田光＋カイドーユタカ＋井谷享志",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2227,12 +3007,12 @@
     {
       "id": "archive-2023-07-21",
       "date": "2023-07-21",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "絶滅動物記 第77章",
+      "venue": "新大久保EARTHDOM",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "平井庸一 Jazz Metal Band＋山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2293,12 +3073,12 @@
     {
       "id": "archive-2022-07-15",
       "date": "2022-07-15",
-      "title": "公演情報未確認",
+      "title": "ライブ",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光（アルトサックス・WX7・トライアングル）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2348,12 +3128,12 @@
     {
       "id": "archive-2022-03-20",
       "date": "2022-03-20",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "即興演奏",
+      "venue": "光が丘公園",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光＋黒澤勇人",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2370,12 +3150,12 @@
     {
       "id": "archive-2022-03-01",
       "date": "2022-03-01",
-      "title": "公演情報未確認",
+      "title": "平井庸一 レコ発ライブ",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "平井庸一／山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2557,12 +3337,12 @@
     {
       "id": "archive-2020-07-21",
       "date": "2020-07-21",
-      "title": "公演情報未確認",
+      "title": "ギターとサックス",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2599,36 +3379,36 @@
       "attachments": []
     },
     {
-      "id": "archive-2019-09-16",
-      "date": "2019-09-16",
-      "title": "公演情報未確認",
+      "id": "archive-2019-09-17",
+      "date": "2019-09-17",
+      "title": "South Penguin ゲスト",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "South Penguin＋山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2019-09-07",
       "date": "2019-09-07",
-      "title": "公演情報未確認",
-      "venue": "Ftarri",
+      "title": "ソロ・デュオ",
+      "venue": "水道橋Ftarri",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "徳永将豪＋山田光（nobitatosuneo）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2019-08-24",
       "date": "2019-08-24",
-      "title": "公演情報未確認",
-      "venue": "Ftarri",
+      "title": "即興トリオ",
+      "venue": "水道橋Ftarri",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "李世揚＋秋山徹次＋山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2656,35 +3436,41 @@
     {
       "id": "archive-2019-07-21",
       "date": "2019-07-21",
-      "title": "公演情報未確認",
-      "venue": "ひかりのうま",
+      "title": "即興デュオ",
+      "venue": "水道橋Ftarri",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "黒澤勇人＋山田光／大上流一＋川島誠／大島輝之＋吉田隆一",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2019-07-15",
       "date": "2019-07-15",
-      "title": "公演情報未確認",
-      "venue": "ひかりのうま",
+      "title": "ライブ",
+      "venue": "新代田FEVER",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "Okada Takuro Electro-Acoustic Ensemble／ナツノムジナ／田渕ひさ子",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2019-07-14",
       "date": "2019-07-14",
-      "title": "公演情報未確認",
-      "venue": "ひかりのうま",
+      "title": "ライブ",
+      "venue": "大久保ひかりのうま",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
-      "attachments": []
+      "performers": "んミィバンド／inochi／ゆめであいましょう",
+      "status": "告知のみ",
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2019/1143537894176378880-D96pprZVAAEzqrH.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2019-06-18",
@@ -2711,23 +3497,23 @@
     {
       "id": "archive-2019-05-29",
       "date": "2019-05-29",
-      "title": "公演情報未確認",
-      "venue": "FORESTLIMIT",
+      "title": "K/A/T/O MASSACRE vol.223",
+      "venue": "幡ヶ谷FORESTLIMIT",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "feather shuttles forever",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2019-05-22",
       "date": "2019-05-22",
-      "title": "公演情報未確認",
-      "venue": "Ftarri",
+      "title": "即興演奏",
+      "venue": "水道橋Ftarri",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "浦裕幸＋加藤裕士＋山田光＋田上碧",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2755,34 +3541,34 @@
     {
       "id": "archive-2019-05-02",
       "date": "2019-05-02",
-      "title": "公演情報未確認",
-      "venue": "Ftarri",
+      "title": "デュオ",
+      "venue": "水道橋Ftarri",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光＋坂本光太",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2019-04-27",
       "date": "2019-04-27",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "春のボム",
+      "venue": "小岩BUSH BASH",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "んミィバンド",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2019-04-21",
       "date": "2019-04-21",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "Local Visions × ライトメロウ部",
+      "venue": "京都METRO",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "feather shuttles forever",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2832,23 +3618,23 @@
     {
       "id": "archive-2019-01-04",
       "date": "2019-01-04",
-      "title": "公演情報未確認",
-      "venue": "Ftarri",
+      "title": "librarians ライブ",
+      "venue": "水道橋Ftarri",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "librarians",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2018-12-29",
       "date": "2018-12-29",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "2018年1000本ノック配信",
+      "venue": "オンライン",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "hikaru yamada／horikirix／入江陽",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -2871,7 +3657,18 @@
       "url": "",
       "performers": "池田若菜 / 岡田拓郎 / 加藤綾子 / 時里充 / 野川菜つみ / 山田光",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2018/1062340827995811840-Dr4xT6UUcAEUeeG.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1062340827995811840-Dr4xVcIU8AU-Oxw.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2018-11-03",
@@ -2882,7 +3679,13 @@
       "url": "",
       "performers": "tamao ninomiya + hikaru yamaha（原文表記）+ 台車 / んミィ / 牛角 / uccelli / 滝沢朋恵",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2018/1057221562720370694-DqwBZwyV4AAI1lP.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2018-10-15",
@@ -2904,7 +3707,18 @@
       "url": "",
       "performers": "",
       "status": "要確認",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2018/1045587266813362178-DoKsBf1VAAE5F_L.jpg",
+          "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2018/1045587266813362178-DoKsBf6V4AAmyCk.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2018-09-22",
@@ -2937,7 +3751,13 @@
       "url": "",
       "performers": "落合四郎 / 川和田遼 / 山田光（ゲスト）",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2018/1013862923318353920-DhG16E4V4AEv0wE.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2018-07-07",
@@ -2992,7 +3812,13 @@
       "url": "",
       "performers": "THE RATEL / TOURS / hikaru yamada and the librarians",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2018/962291113439543296-DVq-i4RVMAM-3vS.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2018-03-07",
@@ -3025,7 +3851,13 @@
       "url": "",
       "performers": "んミィ / inochi / にゃにゃんがプー / 山田光 (sax, tantan)",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2018/967046118612680704-DWujTgeU8AEWisH.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2018-01-27",
@@ -3041,12 +3873,12 @@
     {
       "id": "archive-2018-01-20",
       "date": "2018-01-20",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "real sight party",
+      "venue": "栃木県鹿沼市 興文堂書店",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "NNMIE (N Creamy) バンド",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3107,12 +3939,12 @@
     {
       "id": "archive-2017-10-07",
       "date": "2017-10-07",
-      "title": "公演情報未確認",
-      "venue": "ひかりのうま",
+      "title": "feather shuttles forever",
+      "venue": "大久保ひかりのうま",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "feather shuttles forever",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3157,7 +3989,13 @@
       "url": "",
       "performers": "NNMIEバンド",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2017/846660446530633729-C7_xLp7VwAAEuKF.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2017-04-17",
@@ -3195,12 +4033,12 @@
     {
       "id": "archive-2017-02-15",
       "date": "2017-02-15",
-      "title": "公演情報未確認",
-      "venue": "FORESTLIMIT",
+      "title": "K/A/T/O MASSACRE vol.107",
+      "venue": "幡ヶ谷FORESTLIMIT",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "CQ CREW＋山田光（DJ・サックス）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3272,12 +4110,12 @@
     {
       "id": "archive-2016-12-15",
       "date": "2016-12-15",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "ライブ・DJ",
+      "venue": "東京湾 Jicoo",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "白石美徳／木下良介／Tyler Eaton／山田光（DJ）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3338,12 +4176,12 @@
     {
       "id": "archive-2016-09-23",
       "date": "2016-09-23",
-      "title": "公演情報未確認",
-      "venue": "Ftarri",
+      "title": "即興四重奏",
+      "venue": "水道橋Ftarri",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光＋中川裕貴＋角田哲平＋横川理彦",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3360,23 +4198,23 @@
     {
       "id": "archive-2016-09-17",
       "date": "2016-09-17",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "マリ(mukuchi) band set",
+      "venue": "四谷",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "西海／山田光（b）／ウッチェリ／バイク王",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2016-09-04",
       "date": "2016-09-04",
-      "title": "公演情報未確認",
+      "title": "スパパーン",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "スパパーン＋山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3415,12 +4253,12 @@
     {
       "id": "archive-2016-08-11",
       "date": "2016-08-11",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "opening live",
+      "venue": "高円寺 Bridge guitars",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "librarians／入江陽",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3470,23 +4308,23 @@
     {
       "id": "archive-2016-07-08",
       "date": "2016-07-08",
-      "title": "公演情報未確認",
-      "venue": "Jicoo",
+      "title": "Ensemble Live & DJ",
+      "venue": "Jicoo The Floating Bar",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "白石美徳／影山朋子／荒井美咲／山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2016-06-13",
       "date": "2016-06-13",
-      "title": "公演情報未確認",
+      "title": "hikaru yamada & mukuchi",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光＋mukuchi",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3514,12 +4352,12 @@
     {
       "id": "archive-2016-05-27",
       "date": "2016-05-27",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "毛玉 ゲスト出演",
+      "venue": "渋谷7th FLOOR",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "毛玉＋山田光／池間由布子／F.L.Y.",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3614,7 +4452,13 @@
       "url": "",
       "performers": "hikaru yamada and the librarians",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2016/695202848053661697-CaXbTiAUsAAPXg0.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2016-01-05",
@@ -3663,6 +4507,11 @@
           "type": "image",
           "src": "assets/live/2015/666123842935324672-CT6MGsCU8AE-jnm.jpg",
           "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/668450774658056193-CUbQb6gUkAEBmAV.jpg",
+          "caption": ""
         }
       ]
     },
@@ -3680,12 +4529,12 @@
     {
       "id": "archive-2015-11-04",
       "date": "2015-11-04",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "インストアライブ",
+      "venue": "ディスクユニオン",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -3697,7 +4546,13 @@
       "url": "",
       "performers": "毛玉 / 山田光 / 空気公団（共演イベント）",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2015/660608135107731456-CSrzmLPUEAAxwyb.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2015-09-12",
@@ -3812,6 +4667,11 @@
           "type": "image",
           "src": "assets/live/2015/593755817964228609-CD1xxRTUEAE73P0.jpg",
           "caption": ""
+        },
+        {
+          "type": "image",
+          "src": "assets/live/2015/594648463142309888-CEASUCWUIAI3km1.jpg",
+          "caption": ""
         }
       ]
     },
@@ -3846,7 +4706,13 @@
       "url": "",
       "performers": "本田祥康 (g) / 山田光 (sax,electronics) / 山岸直人 (per)",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2015/582531358263812096-CBWRLt5UgAAbPQD.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2015-03-05",
@@ -3945,7 +4811,13 @@
       "url": "",
       "performers": "librarians",
       "status": "告知のみ",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/live/2016/736000277220724742-CjbMUDFVAAA-1UG.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "archive-2015-01-08",
@@ -3961,12 +4833,12 @@
     {
       "id": "archive-2014-12-28",
       "date": "2014-12-28",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "毛玉 ゲスト出演",
+      "venue": "ミュージックオルグ",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "毛玉＋山田光（ビート・サックス）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -4071,12 +4943,12 @@
     {
       "id": "archive-2014-08-30",
       "date": "2014-08-30",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "ト調ゼミ（仮）",
+      "venue": "吉祥寺 the Foxhole",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "DJ ECM aka 山本達久／山田光（DJ）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -4148,12 +5020,12 @@
     {
       "id": "archive-2014-07-22",
       "date": "2014-07-22",
-      "title": "公演情報未確認",
-      "venue": "ピットイン",
+      "title": "Tokyo Improvisers Festival 2014",
+      "venue": "新宿ピットイン",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光（指揮・サックス）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -4346,12 +5218,12 @@
     {
       "id": "archive-2014-02-04",
       "date": "2014-02-04",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "Trio Improvisation",
+      "venue": "四谷三丁目 喫茶茶会記",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "横川理彦＋吉本裕美子＋山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -4412,23 +5284,12 @@
     {
       "id": "archive-2013-12-28",
       "date": "2013-12-28",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "ジャムセッション",
+      "venue": "江古田フライングティーポット",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
-      "attachments": []
-    },
-    {
-      "id": "archive-2013-12-24",
-      "date": "2013-12-24",
-      "title": "公演情報未確認",
-      "venue": "ミュージックオルグ",
-      "city": "",
-      "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "松本崇史＋山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -4676,12 +5537,12 @@
     {
       "id": "archive-2013-08-25",
       "date": "2013-08-25",
-      "title": "公演情報未確認",
+      "title": "トリオライブ",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光＋黒澤勇人＋高島正志",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -4753,12 +5614,12 @@
     {
       "id": "archive-2013-07-28",
       "date": "2013-07-28",
-      "title": "公演情報未確認",
+      "title": "The Tokyo Improvisers Orchestra 4th Concert",
       "venue": "野方区民ホール",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "Tokyo Improvisers Orchestra",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -4841,12 +5702,23 @@
     {
       "id": "archive-2013-05-18",
       "date": "2013-05-18",
-      "title": "公演情報未確認",
+      "title": "トリオ",
+      "venue": "松戸リフトカフェ",
+      "city": "",
+      "url": "",
+      "performers": "荒井康太＋ヤンマー嶋村＋山田光",
+      "status": "告知のみ",
+      "attachments": []
+    },
+    {
+      "id": "archive-2013-05-17",
+      "date": "2013-05-17",
+      "title": "スケーターのパーティー",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -5026,17 +5898,6 @@
       "attachments": []
     },
     {
-      "id": "archive-2012-12-12",
-      "date": "2012-12-12",
-      "title": "公演情報未確認",
-      "venue": "七針",
-      "city": "",
-      "url": "",
-      "performers": "",
-      "status": "要確認",
-      "attachments": []
-    },
-    {
       "id": "archive-2012-12-11",
       "date": "2012-12-11",
       "title": "ライブラリアンズのパーティー",
@@ -5072,28 +5933,17 @@
     {
       "id": "archive-2012-11-23",
       "date": "2012-11-23",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "学園祭 即興演奏",
+      "venue": "東京外国語大学 223教室",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光ほか",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2012-11-22",
       "date": "2012-11-22",
-      "title": "公演情報未確認",
-      "venue": "",
-      "city": "",
-      "url": "",
-      "performers": "",
-      "status": "要確認",
-      "attachments": []
-    },
-    {
-      "id": "archive-2012-11-21",
-      "date": "2012-11-21",
       "title": "公演情報未確認",
       "venue": "",
       "city": "",
@@ -5160,12 +6010,12 @@
     {
       "id": "archive-2012-09-24",
       "date": "2012-09-24",
-      "title": "公演情報未確認",
-      "venue": "",
+      "title": "須郷史人企画",
+      "venue": "江古田フライングティーポット",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光（gt）＋茂木彩（b）＋穴迫楓（vo,t.sax）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -5215,12 +6065,12 @@
     {
       "id": "archive-2012-08-23",
       "date": "2012-08-23",
-      "title": "公演情報未確認",
+      "title": "JAZU 6「指揮」",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光／入江陽ほか（出演予定）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -5281,12 +6131,12 @@
     {
       "id": "archive-2012-07-16",
       "date": "2012-07-16",
-      "title": "公演情報未確認",
+      "title": "The Tokyo Improvisers Orchestra 2nd Concert",
       "venue": "野方区民ホール",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "Tokyo Improvisers Orchestra",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -5301,36 +6151,36 @@
       "attachments": []
     },
     {
-      "id": "archive-2012-06-26",
-      "date": "2012-06-26",
-      "title": "公演情報未確認",
+      "id": "archive-2012-06-27",
+      "date": "2012-06-27",
+      "title": "ライブ",
       "venue": "サラヴァ東京",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
-      "id": "archive-2012-06-12",
-      "date": "2012-06-12",
-      "title": "公演情報未確認",
-      "venue": "外大の大集会室",
+      "id": "archive-2012-06-13",
+      "date": "2012-06-13",
+      "title": "ソロライブ",
+      "venue": "東京外国語大学 大集会室",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光（サックス・ギター弾き語り）",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2012-05-17",
       "date": "2012-05-17",
-      "title": "公演情報未確認",
-      "venue": "試聴室",
+      "title": "即興トリオ",
+      "venue": "黄金町試聴室その2",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光（アルトクラリネット）＋ヴィブラフォン＋ドラム",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -5347,34 +6197,34 @@
     {
       "id": "archive-2012-02-20",
       "date": "2012-02-20",
-      "title": "公演情報未確認",
+      "title": "ライブ",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2012-01-08",
       "date": "2012-01-08",
-      "title": "公演情報未確認",
+      "title": "フリージャズライブ",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
       "id": "archive-2011-04-16",
       "date": "2011-04-16",
-      "title": "公演情報未確認",
-      "venue": "ラグロット",
+      "title": "入江陽企画ライブ",
+      "venue": "駒込ラグロット",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
@@ -5391,12 +6241,12 @@
     {
       "id": "archive-2010-10-25",
       "date": "2010-10-25",
-      "title": "公演情報未確認",
+      "title": "ソロライブ",
       "venue": "",
       "city": "",
       "url": "",
-      "performers": "",
-      "status": "要確認",
+      "performers": "山田光",
+      "status": "告知のみ",
       "attachments": []
     },
     {
