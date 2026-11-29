@@ -2,7 +2,7 @@
   "site": {
     "name": "Hikaru Yamada",
     "subtitle": "Saxophonist / Composer / Producer",
-    "contact": "",
+    "contact": "hikaru0yamada0@gmail.com",
     "links": [],
     "photo": "assets/portrait.jpg",
     "photoCredit": "Photo © 齊藤聡",
@@ -11,8 +11,8 @@
       "ja": "東京を拠点に活動するサックス奏者、作曲家、プロデューサー。ジャズ、即興演奏、サンプリングを用いたポップス、音楽制作などに取り組む。hikaru yamada and the librariansを主宰し、2024年にOPAC LABELを設立。"
     },
     "professionalCredits": {
-      "en": "Selected professional credits in game audio and music production.",
-      "ja": "ゲーム音響・音楽制作などの職務上のクレジット。"
+      "ja": "ゲーム音響・音楽制作などの職務上のクレジット。",
+      "en": "Selected professional credits in game audio and music production."
     },
     "professionalLink": "https://vgmdb.net/artist/34588",
     "attachments": []
@@ -1596,6 +1596,36 @@
     }
   ],
   "media": [
+    {
+      "id": "yt79jc0a",
+      "title": "Review hikaru yamada and mcje: live!(2025)",
+      "date": "2025-03-07",
+      "outlet": "TURN",
+      "url": "https://turntokyo.com/reviews/hikaru-yamada-and-mcje-live/",
+      "body": {
+        "ja": "",
+        "en": ""
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/media/image-mx1tma87-wdf1uemu.png",
+          "caption": "スクリーンショット 2026-11-29 21.33.50.png"
+        }
+      ]
+    },
+    {
+      "id": "50zpso4k",
+      "title": "hikaru yamadaとは何者か？ シーンの触媒にして「音楽だけ」を求める音楽家の軌跡 (2021))",
+      "date": "2021-04-03",
+      "outlet": "TURN",
+      "url": "https://turntokyo.com/features/hikaru-yamada-interview/",
+      "body": {
+        "ja": "",
+        "en": ""
+      },
+      "attachments": []
+    },
     {
       "id": "live-archive-images-2013",
       "title": "2013 — Archive images",
