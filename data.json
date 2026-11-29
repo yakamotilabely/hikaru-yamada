@@ -1562,14 +1562,20 @@
   "live": [
     {
       "id": "archive-2026-12-11",
-      "date": "2026-12-11",
       "title": "Currents",
+      "date": "2026-12-11",
       "venue": "幡ヶ谷 forestlimit",
       "city": "",
-      "url": "",
-      "performers": "平井庸一 / 大藏雅彦 / 山田光 / 埜咲ロクロウ / 荒井康太",
+      "performers": "Currents（平井庸一 / 大藏雅彦 / 山田光 / 埜咲ロクロウ / 荒井康太）\n\nat her open door\ndemipogune\nOne Boiling Point\nRYECROFT\nCurrents\nnkz\n伊藤誠亮",
       "status": "開催予定",
-      "attachments": []
+      "url": "https://musiee.jp/event/807013",
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/media/image-mx1rv7tc-xsjmkyiz.jpg",
+          "caption": "IMG_0038.jpeg"
+        }
+      ]
     }
   ],
   "media": [
