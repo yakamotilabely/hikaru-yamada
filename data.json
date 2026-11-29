@@ -1547,16 +1547,8 @@
         "en": "A music project drawing on sampling-based pop and jazz.",
         "ja": "サンプリング・ポップとジャズを横断する音楽プロジェクト。"
       },
-      "url": ""
-    },
-    {
-      "id": "opac",
-      "name": "OPAC LABEL",
-      "description": {
-        "en": "An independent record label established in 2024.",
-        "ja": "2024年に設立したインディペンデント・レーベル。"
-      },
-      "url": ""
+      "url": "https://hikaru-yamada-librarians.bandcamp.com/",
+      "attachments": []
     }
   ],
   "live": [
@@ -1636,7 +1628,7 @@
       "outlet": "",
       "url": "",
       "body": {
-        "ja": "chat gpt proの無料期間にいろいろと自分に必要なアプリやシンセ関連のツール、サイトを作っていました。それと1952年以前のリーコニッツの研究をしたり。\ntest",
+        "ja": "chat gpt proの無料期間にいろいろと自分に必要なアプリやシンセ関連のツール、サイトを作っていました。\nそれと1952年以前のリーコニッツの研究をしたり。",
         "en": ""
       },
       "attachments": [
