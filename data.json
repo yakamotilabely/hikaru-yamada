@@ -1561,5 +1561,17 @@
   "live": [],
   "media": [],
   "news": [],
-  "blog": []
+  "blog": [
+    {
+      "id": "z1ri5gqg",
+      "title": "test",
+      "date": "",
+      "outlet": "",
+      "url": "",
+      "body": {
+        "ja": "サイトを試作中",
+        "en": ""
+      }
+    }
+  ]
 }
