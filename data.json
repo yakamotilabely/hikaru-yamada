@@ -1622,6 +1622,18 @@
   "news": [],
   "blog": [
     {
+      "id": "9gy59uhy",
+      "title": "KORG DSS-1のサンプル転送",
+      "date": "",
+      "outlet": "",
+      "url": "",
+      "body": {
+        "ja": "アプリを作った。今度詳しく書きます。",
+        "en": ""
+      },
+      "attachments": []
+    },
+    {
       "id": "us1dcu3r",
       "title": "test",
       "date": "2026-11-29",
