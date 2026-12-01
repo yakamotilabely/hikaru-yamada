@@ -12,18 +12,31 @@ const youtube=s=>{try{const u=new URL(s),h=u.hostname;let id='';if(['youtube.com
 const displayCaption = item => {
   const raw = String(item?.caption || '').trim();
   if (!raw) return '';
-  const base = String(item?.src || '').split(/[?#]/,1)[0].split('/').pop() || '';
-  let decoded = base;
-  try { decoded = decodeURIComponent(base); } catch {}
-  if (raw === base || raw === decoded || /^(?:IMG[_-]?\d+|DSC[_-]?\d+|[\w ()-]+)\.(?:jpe?g|png|webp|gif|mp3|mp4|m4a|mov)$/i.test(raw)) return '';
+  const source = String(item?.src || '').split(/[?#]/, 1)[0].split('/').pop() || '';
+  let decoded = source;
+  try { decoded = decodeURIComponent(source); } catch {}
+  const isFilename = /\.(?:jpe?g|png|webp|gif|heic|heif|avif|bmp|tiff?|svg|mp3|m4a|wav|flac|aac|ogg|opus|mp4|m4v|mov|webm)$/i;
+  // Includes Japanese filenames like スクリーンショット 2026-11-29 21.33.50.png.
+  // Hand-written captions without an extension are kept.
+  if (raw === source || raw === decoded || isFilename.test(raw)) return '';
   return raw;
+};
+// Render an article's Details link only for a real HTTP(S) destination.
+// This is an editorial link, never a generated link to the uploaded media file.
+const detailsLink = input => {
+  if (typeof input !== 'string' || !/^https?:\/\//i.test(input.trim())) return '';
+  try {
+    const target = new URL(input.trim());
+    if (!['https:', 'http:'].includes(target.protocol)) return '';
+    return `<p class="external-details"><a href="${esc(target.href)}" target="_blank" rel="noopener noreferrer">${t('Details','詳細')}</a></p>`;
+  } catch { return ''; }
 };
 const attach=items=>!Array.isArray(items)?'':items.map(a=>{let u=safeMedia(a?.src||''),cap=esc(displayCaption(a));if(!u)return '';let tag='';if(a.type==='image')tag=`<img loading="lazy" src="${esc(u)}" alt="${cap}">`;if(a.type==='audio')tag=`<audio controls preload="none" src="${esc(u)}"></audio>`;if(a.type==='video')tag=`<video controls preload="none" playsinline src="${esc(u)}"></video>`;if(a.type==='youtube'){const v=youtube(u);if(v)tag=`<iframe loading="lazy" src="${esc(v)}" title="${cap||'Video'}" allowfullscreen></iframe>`;}return tag?`<figure>${tag}${cap?`<figcaption>${cap}</figcaption>`:''}</figure>`:'';}).filter(Boolean).join('');
 const cleanDate=s=>String(s||'').trim();
 const time=s=>{const m=cleanDate(s).match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);return m?`${m[1]}-${m[2].padStart(2,'0')}-${m[3].padStart(2,'0')}`:''};
 const yearmonth=s=>time(s).slice(0,7);
 const entries=()=>((db?.blog||[]).filter(x=>!String(x.id||'').startsWith('live-archive-images-')).map((item,index)=>({item,index,sortDate:time(item.date)}))).sort((a,b)=>b.sortDate.localeCompare(a.sortDate)||a.index-b.index);
-function post(r){const x=r.item;const body=String(loc(x.body)||'');return `<article class="project hy-post" id="post-${r.index}"><h3>${esc(x.title)}</h3><p class="meta">${esc([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${body?body.split(/\n\n+/).map(v=>`<p>${esc(v).replace(/\n/g,'<br>')}</p>`).join(''):''}${x.attachments?.length?`<div class="attachments">${attach(x.attachments)}</div>`:''}</article>`;}
+function post(r){const x=r.item;const body=String(loc(x.body)||'');return `<article class="project hy-post" id="post-${r.index}"><h3>${esc(x.title)}</h3><p class="meta">${esc([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${body?body.split(/\n\n+/).map(v=>`<p>${esc(v).replace(/\n/g,'<br>')}</p>`).join(''):''}${detailsLink(x.url)}${x.attachments?.length?`<div class="attachments">${attach(x.attachments)}</div>`:''}</article>`;}
 function blog(){const c=document.getElementById('content'), list=entries(), dated=list.filter(x=>x.sortDate), noDate=list.filter(x=>!x.sortDate);
  const years=[...new Set(dated.map(x=>x.sortDate.slice(0,4)))].sort().reverse();
  const qs=new URLSearchParams(location.search), qry=qs.get('year'), qm=qs.get('month');

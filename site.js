@@ -4,18 +4,22 @@ const page = document.body.dataset.page;
 let data;
 let lang = sessionStorage.getItem('hy-lang') === 'ja' ? 'ja' : 'en';
 let blogYear = null, blogMonth = null;
+let pastLiveOpenYears = null;
 const t = (en,ja) => lang === 'ja' ? ja : en;
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const url = s => {try {let u = new URL(s,location.href); return ['https:','http:'].includes(u.protocol) ? u.href : '';}catch{return '';}};
+const url = s => {if(typeof s !== 'string' || !/^https?:\/\//i.test(s.trim()))return '';try {let u = new URL(s.trim()); return ['https:','http:'].includes(u.protocol) ? u.href : '';}catch{return '';}};
 const mediaSrc = s => { if(/^assets\/[\w./-]+$/.test(s||'')) return s;return url(s); };
 // Hide captions that are only upload filenames; preserve user-written descriptions.
 const displayCaption = item => {
   const raw = String(item?.caption || '').trim();
   if (!raw) return '';
-  const base = String(item?.src || '').split(/[?#]/,1)[0].split('/').pop() || '';
-  let decoded = base;
-  try { decoded = decodeURIComponent(base); } catch {}
-  if (raw === base || raw === decoded || /^(?:IMG[_-]?\d+|DSC[_-]?\d+|[\w ()-]+)\.(?:jpe?g|png|webp|gif|mp3|mp4|m4a|mov)$/i.test(raw)) return '';
+  const source = String(item?.src || '').split(/[?#]/, 1)[0].split('/').pop() || '';
+  let decoded = source;
+  try { decoded = decodeURIComponent(source); } catch {}
+  const isFilename = /\.(?:jpe?g|png|webp|gif|heic|heif|avif|bmp|tiff?|svg|mp3|m4a|wav|flac|aac|ogg|opus|mp4|m4v|mov|webm)$/i;
+  // Includes Japanese filenames like スクリーンショット 2026-11-29 21.33.50.png.
+  // Hand-written captions without an extension are kept.
+  if (raw === source || raw === decoded || isFilename.test(raw)) return '';
   return raw;
 };
 const videoEmbed = s => {try {const u=new URL(s);if(u.protocol!=='https:')return '';let id='';if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)&&u.pathname==='/watch')id=u.searchParams.get('v')||'';if(u.hostname==='youtu.be')id=u.pathname.slice(1);if(!/^[A-Za-z0-9_-]{11}$/.test(id))return '';return `https://www.youtube-nocookie.com/embed/${id}`;}catch{return '';}};
@@ -53,7 +57,7 @@ function render(){
     function draw(){
       f.innerHTML=categories.map(([key,label])=>`<button type="button" data-filter="${key}" class="${key===selected?'active':''}">${label}</button>`).join('');
       const entries=(data.releases||[]).filter(x=>selected==='all'||x.category===selected).sort((a,b)=>String(b.releaseDate||b.year||'').localeCompare(String(a.releaseDate||a.year||'')));
-      r.innerHTML=entries.length ? entries.map(x=>`<article class="entry"><img src="${e(image(x.cover))}" alt="${e(x.title)} — cover" loading="lazy"><div><h3>${e(x.title)}</h3><p class="meta">${[x.artist,x.releaseDate||x.year,x.label,x.format].filter(Boolean).map(e).join(' · ')}</p>${localized(x.notes)?`<p>${e(localized(x.notes))}</p>`:''}${link(x.url,t('Listen / Details','試聴・詳細'))}${renderAttachments(x.attachments)}</div></article>`).join('') : `<p class="muted">${t('No entries yet.','まだ登録がありません。')}</p>`;
+      r.innerHTML=entries.length ? entries.map(x=>`<article class="entry"><img src="${e(image(x.cover))}" alt="${e(x.title)} — cover" loading="lazy"><div><h3>${e(x.title)}</h3><p class="meta">${[x.artist,x.releaseDate||x.year,x.label,x.format].filter(Boolean).map(e).join(' · ')}</p>${localized(x.notes)?`<p>${e(localized(x.notes))}</p>`:''}${link(x.url,t('Listen','試聴'))}${renderAttachments(x.attachments)}</div></article>`).join('') : `<p class="muted">${t('No entries yet.','まだ登録がありません。')}</p>`;
       f.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.filter;draw();}));
     }
     draw();
@@ -61,7 +65,7 @@ function render(){
     const labels={media:t('Media / Press','メディア掲載・出演'),news:t('News','ニュース'),blog:t('Blog','ブログ')};
     const all=data[page]||[];
     const list=all.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
-    const renderPost=x=>`<article class="project" id="post-${all.indexOf(x)}"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${page==='blog'?'':link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}${renderAttachments(x.attachments)}</article>`;
+    const renderPost=x=>`<article class="project" id="post-${all.indexOf(x)}"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${(page==='media'||page==='blog')?link(x.url,t('Details','詳細')):''}${renderAttachments(x.attachments)}</article>`;
     if(page==='blog'){
       // Render ONLY the selected month: older posts (and their attachments) stay out of the DOM.
       const dated=list.filter(x=>/^\d{4}-\d{2}/.test(String(x.date||'')));
@@ -96,6 +100,7 @@ function render(){
       let href=({live:'live.html',pastLive:'past-live.html',media:'media.html',news:'news.html',blog:'blog.html'})[k];
       if(k==='blog'&&/^\d{4}-\d{2}/.test(String(x.date||'')))href+=`?year=${x.date.slice(0,4)}&month=${x.date.slice(5,7)}`;
       if(['blog','media','news'].includes(k))href+=`#post-${i}`;
+      if(k==='pastLive'||k==='live')href+=`#event-${i}`;
       add(k,({live:t('Live','ライブ'),pastLive:t('Past Live','過去のライブ'),media:t('Media','メディア'),news:t('News','ニュース'),blog:t('Blog','ブログ')})[k],x,href);
     }));
     const s=data.site||{};
@@ -105,8 +110,24 @@ function render(){
   } else if(page==='projects'){
     c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}${renderAttachments(x.attachments)}</section>`).join('')}`;
   } else if(page==='live'||page==='pastLive'){
-    const live=(data[page]||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-    c.innerHTML=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>${live.length?live.map(x=>`<article class="project"><h3>${e(x.date)} — ${e(x.title)}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${link(x.url,t('Details','詳細'))}${renderAttachments(x.attachments)}</article>`).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`}`;
+    const live=(data[page]||[]).map((item,index)=>({item,index})).sort((a,b)=>String(b.item.date||'').localeCompare(String(a.item.date||''))||a.index-b.index);
+    const performance=({item:x,index})=>`<article class="project live-entry" id="event-${index}"><h3>${e(x.date||'')} — ${e(x.title||'')}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${link(x.url,t('Details','詳細'))}${renderAttachments(x.attachments)}</article>`;
+    const heading=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>`;
+    if(page==='live'){
+      c.innerHTML=heading+(live.length?live.map(performance).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`);
+    }else{
+      // One expandable section per year; latest year is expanded on the first load.
+      const groups=new Map();
+      for(const entry of live){const match=String(entry.item.date||'').match(/^(\d{4})/);const y=match?match[1]:'undated';if(!groups.has(y))groups.set(y,[]);groups.get(y).push(entry);}
+      const years=[...groups.keys()].sort((a,b)=>a==='undated'?1:b==='undated'?-1:b.localeCompare(a));
+      if(pastLiveOpenYears===null)pastLiveOpenYears=new Set(years.length?[years[0]]:[]);
+      c.innerHTML=heading+(years.length?years.map(y=>`<details class="past-live-year" data-live-year="${e(y)}" ${pastLiveOpenYears.has(y)?'open':''}><summary>${y==='undated'?t('Date unknown','日付未設定'):e(y)} <span class="archive-year-count">(${groups.get(y).length})</span></summary><div class="past-live-year-content">${groups.get(y).map(performance).join('')}</div></details>`).join(''):`<p>${t('No past performances listed.','過去の公演情報はまだありません。')}</p>`);
+      c.querySelectorAll('.past-live-year').forEach(el=>el.addEventListener('toggle',()=>{const y=el.dataset.liveYear;if(el.open)pastLiveOpenYears.add(y);else pastLiveOpenYears.delete(y);}));
+      if(/^#event-\d+$/.test(location.hash)){
+        const target=document.getElementById(location.hash.slice(1));
+        if(target){const parent=target.closest('.past-live-year');if(parent){parent.open=true;pastLiveOpenYears.add(parent.dataset.liveYear);}requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));}
+      }
+    }
   }
 }
 function setLang(l){lang=l;sessionStorage.setItem('hy-lang',lang);render();}
