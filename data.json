@@ -1622,6 +1622,24 @@
   "news": [],
   "blog": [
     {
+      "id": "oxbacke7",
+      "title": "test2",
+      "date": "2026-12-02",
+      "outlet": "",
+      "url": "",
+      "body": {
+        "ja": "",
+        "en": ""
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/media/image-mx4jv3mz-zbbmyrch.png",
+          "caption": "IMG_9896.png"
+        }
+      ]
+    },
+    {
       "id": "9gy59uhy",
       "title": "KORG DSS-1のサンプル転送",
       "date": "2026-12-01",
