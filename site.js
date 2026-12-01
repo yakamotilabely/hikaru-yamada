@@ -2,14 +2,24 @@
 'use strict';
 const page = document.body.dataset.page;
 let data;
-let selectedLiveYear = null;
 let lang = sessionStorage.getItem('hy-lang') === 'ja' ? 'ja' : 'en';
+let blogYear = null, blogMonth = null;
 const t = (en,ja) => lang === 'ja' ? ja : en;
 const e = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url = s => {try {let u = new URL(s,location.href); return ['https:','http:'].includes(u.protocol) ? u.href : '';}catch{return '';}};
 const mediaSrc = s => { if(/^assets\/[\w./-]+$/.test(s||'')) return s;return url(s); };
+// Hide captions that are only upload filenames; preserve user-written descriptions.
+const displayCaption = item => {
+  const raw = String(item?.caption || '').trim();
+  if (!raw) return '';
+  const base = String(item?.src || '').split(/[?#]/,1)[0].split('/').pop() || '';
+  let decoded = base;
+  try { decoded = decodeURIComponent(base); } catch {}
+  if (raw === base || raw === decoded || /^(?:IMG[_-]?\d+|DSC[_-]?\d+|[\w ()-]+)\.(?:jpe?g|png|webp|gif|mp3|mp4|m4a|mov)$/i.test(raw)) return '';
+  return raw;
+};
 const videoEmbed = s => {try {const u=new URL(s);if(u.protocol!=='https:')return '';let id='';if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)&&u.pathname==='/watch')id=u.searchParams.get('v')||'';if(u.hostname==='youtu.be')id=u.pathname.slice(1);if(!/^[A-Za-z0-9_-]{11}$/.test(id))return '';return `https://www.youtube-nocookie.com/embed/${id}`;}catch{return '';}};
-function renderAttachments(items){if(!Array.isArray(items)||!items.length)return '';return `<div class="attachments">${items.map(item=>{const src=mediaSrc(item?.src),kind=item?.type,caption=e(item?.caption||'');if(!src)return '';if(kind==='image')return `<figure><img loading="lazy" src="${e(src)}" alt="${caption}">${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='audio')return `<figure><audio controls preload="none" src="${e(src)}">Audio unavailable.</audio>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='video')return `<figure><video controls preload="none" playsinline src="${e(src)}">Video unavailable.</video>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='youtube'){const embed=videoEmbed(src);return embed?`<figure><iframe loading="lazy" src="${e(embed)}" title="${caption||'YouTube video'}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`:'';}return '';}).join('')}</div>`;}
+function renderAttachments(items){if(!Array.isArray(items)||!items.length)return '';return `<div class="attachments">${items.map(item=>{const src=mediaSrc(item?.src),kind=item?.type,caption=e(displayCaption(item));if(!src)return '';if(kind==='image')return `<figure><img loading="lazy" src="${e(src)}" alt="${caption}">${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='audio')return `<figure><audio controls preload="none" src="${e(src)}">Audio unavailable.</audio>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='video')return `<figure><video controls preload="none" playsinline src="${e(src)}">Video unavailable.</video>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='youtube'){const embed=videoEmbed(src);return embed?`<figure><iframe loading="lazy" src="${e(embed)}" title="${caption||'YouTube video'}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`:'';}return '';}).join('')}</div>`;}
 const image = s => {if(!s)return 'assets/cover-placeholder.svg'; if(/^assets\/[\w./-]+$/.test(s))return s; return url(s) || 'assets/cover-placeholder.svg';};
 const localized = v => typeof v === 'object' && v !== null ? (v[lang] || v.en || v.ja || '') : (v || '');
 const link = (u,label) => url(u) ? `<a href="${e(url(u))}" target="_blank" rel="noopener noreferrer">${e(label)}</a>` : '';
@@ -26,6 +36,7 @@ function render(){
   document.querySelector('[data-nav="media"]').textContent=t('Media','メディア');
   document.querySelector('[data-nav="news"]').textContent=t('News','ニュース');
   document.querySelector('[data-nav="blog"]').textContent=t('Blog','ブログ');
+  const searchNav=document.querySelector('[data-nav="search"]');if(searchNav)searchNav.textContent=t('Search','検索');
   const c=document.getElementById('content'),s=data.site||{};
   if(page==='bio'){
     c.innerHTML=`<figure class="portraitfigure"><img class="portrait" src="${e(image(s.photo))}" alt="Hikaru Yamada"><figcaption>${e(s.photoCredit||'')}</figcaption></figure>
@@ -48,28 +59,54 @@ function render(){
     draw();
   } else if(['media','news','blog'].includes(page)){
     const labels={media:t('Media / Press','メディア掲載・出演'),news:t('News','ニュース'),blog:t('Blog','ブログ')};
-    const list=(data[page]||[]).filter(x=>!String(x.id).startsWith('live-archive-images-')).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
-    c.innerHTML=`<h2>${labels[page]}</h2>${list.length?list.map(x=>`<article class="project"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}${renderAttachments(x.attachments)}</article>`).join(''):`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`}`;
+    const all=data[page]||[];
+    const list=all.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+    const renderPost=x=>`<article class="project" id="post-${all.indexOf(x)}"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${page==='blog'?'':link(x.url,t('Read / Listen / Details','記事・音源・詳細'))}${renderAttachments(x.attachments)}</article>`;
+    if(page==='blog'){
+      // Render ONLY the selected month: older posts (and their attachments) stay out of the DOM.
+      const dated=list.filter(x=>/^\d{4}-\d{2}/.test(String(x.date||'')));
+      const years=[...new Set(dated.map(x=>String(x.date).slice(0,4)))].sort().reverse();
+      const query=new URLSearchParams(location.search);
+      const requestedYear=query.get('year'), requestedMonth=query.get('month');
+      if(blogYear===null)blogYear=years.includes(requestedYear)?requestedYear:(years[0]||'');
+      if(!years.includes(blogYear))blogYear=years[0]||'';
+      const months=[...new Set(dated.filter(x=>String(x.date).startsWith(blogYear+'-')).map(x=>String(x.date).slice(5,7)))].sort().reverse();
+      if(blogMonth===null)blogMonth=(requestedYear===blogYear&&months.includes(requestedMonth))?requestedMonth:(months[0]||'');
+      if(!months.includes(blogMonth))blogMonth=months[0]||'';
+      const active=dated.filter(x=>String(x.date).startsWith(blogYear+'-'+blogMonth));
+      const undated=list.filter(x=>!/^\d{4}-\d{2}/.test(String(x.date||'')));
+      c.innerHTML=`<h2>${labels[page]}</h2>${years.length?`<div class="archive-label">${t('Year','年')}</div><div class="archive-tabs" id="blog-years" role="group" aria-label="${t('Year','年')}">${years.map(y=>`<button type="button" data-year="${y}" aria-pressed="${y===blogYear}">${y}</button>`).join('')}</div><div class="archive-label">${t('Month','月')}</div><div class="archive-tabs" id="blog-months" role="group" aria-label="${t('Month','月')}">${months.map(m=>`<button type="button" data-month="${m}" aria-pressed="${m===blogMonth}">${Number(m)}${t('','月')}</button>`).join('')}</div><p class="archive-count">${blogYear}/${blogMonth} — ${active.length} ${t('posts','件')}</p>${active.map(renderPost).join('')}`:''}${undated.length?`<h3 class="archive-undated">${t('Undated posts','日付未設定の記事')}</h3>${undated.map(renderPost).join('')}`:''}${!list.length?`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`:''}`;
+      c.querySelectorAll('[data-year]').forEach(b=>b.onclick=()=>{blogYear=b.dataset.year;blogMonth=null;history.replaceState(null,'',location.pathname);render();});
+      c.querySelectorAll('[data-month]').forEach(b=>b.onclick=()=>{blogMonth=b.dataset.month;history.replaceState(null,'',location.pathname);render();});
+      if(location.hash.startsWith('#post-'))requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView());
+    }else{
+      c.innerHTML=`<h2>${labels[page]}</h2>${list.length?list.map(renderPost).join(''):`<p class="muted">${t('No entries yet.','現在、掲載記事はありません。')}</p>`}`;
+    }
+  } else if(page==='search'){
+    const params=new URLSearchParams(location.search),q=(params.get('q')||'').trim().slice(0,120);
+    const items=[];
+    const add=(type,heading,x,href,extra='')=>{
+      const textParts=[x.title,x.name,x.artist,x.venue,x.city,x.outlet,x.label,x.format,x.year,x.releaseDate,x.date,x.notes,x.body,x.description,extra];
+      const plain=textParts.map(v=>typeof v==='object'&&v!==null?Object.values(v).join(' '):String(v||'')).join(' ');
+      if(q && plain.toLocaleLowerCase().includes(q.toLocaleLowerCase()))items.push({heading,title:x.title||x.name||heading,date:x.date||x.releaseDate||x.year||'',href,plain});
+    };
+    (data.releases||[]).forEach(x=>add('releases',t('Discography','作品一覧'),x,'discography.html'));
+    (data.projects||[]).forEach(x=>add('projects',t('Projects','プロジェクト'),x,'projects.html'));
+    ['live','pastLive','media','news','blog'].forEach(k=>(data[k]||[]).forEach((x,i)=>{
+      let href=({live:'live.html',pastLive:'past-live.html',media:'media.html',news:'news.html',blog:'blog.html'})[k];
+      if(k==='blog'&&/^\d{4}-\d{2}/.test(String(x.date||'')))href+=`?year=${x.date.slice(0,4)}&month=${x.date.slice(5,7)}`;
+      if(['blog','media','news'].includes(k))href+=`#post-${i}`;
+      add(k,({live:t('Live','ライブ'),pastLive:t('Past Live','過去のライブ'),media:t('Media','メディア'),news:t('News','ニュース'),blog:t('Blog','ブログ')})[k],x,href);
+    }));
+    const s=data.site||{};
+    add('site',t('Biography','略歴'),{name:s.name,body:s.bio,notes:s.professionalCredits},'index.html');
+    const results=items.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+    c.innerHTML=`<h2>${t('Search','サイト内検索')}</h2><form class="search-form" id="search-form" action="search.html" method="get"><label for="site-query">${t('Search the website','サイト全体を検索')}</label><div><input id="site-query" name="q" type="search" value="${e(q)}" maxlength="120" placeholder="${t('Keyword','キーワード')}" required><button type="submit">${t('Search','検索')}</button></div></form>${q?`<p class="archive-count">${results.length} ${t('results for','件の検索結果：')} “${e(q)}”</p>${results.map(x=>`<article class="search-result"><p class="meta">${e(x.heading)}${x.date?' · '+e(x.date):''}</p><h3><a href="${e(x.href)}">${e(x.title)}</a></h3></article>`).join('')||`<p class="muted">${t('No matches found.','一致する項目がありません。')}</p>`}`:`<p class="muted">${t('Enter a keyword to search releases, live dates, articles and more.','作品・ライブ・記事などを横断検索できます。')}</p>`}`;
   } else if(page==='projects'){
     c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}${renderAttachments(x.attachments)}</section>`).join('')}`;
   } else if(page==='live'||page==='pastLive'){
     const live=(data[page]||[]).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
-    const entry=x=>`<article class="project live-entry"><h3>${e(x.date)}${x.title&&x.title!=='公演情報未確認'?' — '+e(x.title):''}</h3>${x.venue||x.city?`<p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>`:''}${x.performers?`<p class="live-performers">${e(x.performers)}</p>`:''}${x.status==='告知のみ'?`<p class="live-status">${t('Announcement record','告知記録')}</p>`:''}${x.status==='中止'||x.status==='出演辞退'?`<p class="live-status">${e(x.status)}</p>`:''}${x.url?link(x.url,t('Details','詳細')):''}${renderAttachments(x.attachments)}</article>`;
-    const years=[...new Set(live.map(x=>String(x.date||'').slice(0,4)))].filter(y=>/^\d{4}$/.test(y));
-    if(page==='pastLive' && years.length){
-      if(!years.includes(selectedLiveYear)) selectedLiveYear=years[0];
-      c.innerHTML=`<h2>${t('Past Live','過去のライブ')}</h2><label for="live-year-select">${t('Year','年を選択')}</label> <select id="live-year-select">${years.map(y=>`<option value="${e(y)}" ${y===selectedLiveYear?'selected':''}>${e(y)}</option>`).join('')}</select><div id="live-year-content"></div>`;
-      const drawYear=()=>{
-        const subset=live.filter(x=>String(x.date||'').slice(0,4)===selectedLiveYear);
-        const target=document.getElementById('live-year-content');
-        target.innerHTML=`<h3 class="live-year">${e(selectedLiveYear)} <span class="live-status">${subset.length} ${t('records','件')}</span></h3>${subset.map(entry).join('')}`;
-        const gallery=(data.media||[]).filter(x=>x.id==='live-archive-images-'+selectedLiveYear).flatMap(x=>x.attachments||[]);
-        if(gallery.length)target.insertAdjacentHTML('beforeend',`<section class="project archive-gallery"><h3>${t('Archive images','アーカイブ画像')} (${gallery.length})</h3><p class="muted">${t('Images from posts in this year; event dates may differ.','この年の投稿画像です。公演日とは異なる場合があります。')}</p>${renderAttachments(gallery)}</section>`);
-        target.querySelectorAll('.attachments figure img').forEach(img=>{const a=document.createElement('a');a.href=img.src;a.target='_blank';a.rel='noopener noreferrer';img.replaceWith(a);a.append(img);});
-      };
-      document.getElementById('live-year-select').onchange=ev=>{selectedLiveYear=ev.target.value;drawYear();}; drawYear();
-    }else c.innerHTML=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>${live.length?live.map(entry).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`}`;
-
+    c.innerHTML=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>${live.length?live.map(x=>`<article class="project"><h3>${e(x.date)} — ${e(x.title)}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${link(x.url,t('Details','詳細'))}${renderAttachments(x.attachments)}</article>`).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`}`;
   }
 }
 function setLang(l){lang=l;sessionStorage.setItem('hy-lang',lang);render();}
