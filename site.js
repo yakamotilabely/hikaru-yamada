@@ -111,7 +111,7 @@ function render(){
     c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}${renderAttachments(x.attachments)}</section>`).join('')}`;
   } else if(page==='live'||page==='pastLive'){
     const live=(data[page]||[]).map((item,index)=>({item,index})).sort((a,b)=>String(b.item.date||'').localeCompare(String(a.item.date||''))||a.index-b.index);
-    const performance=({item:x,index})=>`<article class="project live-entry" id="event-${index}"><h3>${e(x.date||'')} — ${e(x.title||'')}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${link(x.url,t('Details','詳細'))}${renderAttachments(x.attachments)}</article>`;
+    const performance=({item:x,index})=>`<article class="project live-entry" id="event-${index}"><h3>${e(x.date||'')} — ${e(x.title||'')}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${x.performers?`<p class="live-performers">${e(x.performers).replace(/\n/g,'<br>')}</p>`:''}${link(x.url,t('Details','詳細'))}${renderAttachments(x.attachments)}</article>`;
     const heading=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>`;
     if(page==='live'){
       c.innerHTML=heading+(live.length?live.map(performance).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`);
