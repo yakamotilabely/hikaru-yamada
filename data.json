@@ -59,12 +59,13 @@
       "label": "",
       "format": "",
       "category": "leader",
-      "cover": "assets/cover-placeholder.svg",
       "url": "https://hikaru-yamada-librarians.bandcamp.com/album/golden-veins",
       "notes": {
         "en": "",
         "ja": ""
-      }
+      },
+      "cover": "assets/cover-mx6t0vpg-5wknl5ed.jpg",
+      "attachments": []
     },
     {
       "id": "release-004",
@@ -75,12 +76,13 @@
       "label": "",
       "format": "",
       "category": "leader",
-      "cover": "assets/cover-placeholder.svg",
       "url": "https://hikaru-yamada-librarians.bandcamp.com/album/constantinople",
       "notes": {
         "en": "",
         "ja": ""
-      }
+      },
+      "cover": "assets/cover-mx6t2zkx-sd7i0wai.jpg",
+      "attachments": []
     },
     {
       "id": "release-005",
