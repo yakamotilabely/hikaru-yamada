@@ -1609,6 +1609,24 @@
   ],
   "media": [
     {
+      "id": "vaw9e84m",
+      "title": "test",
+      "date": "2026-12-04",
+      "outlet": "ele-king",
+      "url": "https://www.ele-king.net/news/007326/",
+      "body": {
+        "ja": "",
+        "en": ""
+      },
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/media/image-mx7lmx5q-68yptp5p.jpg",
+          "caption": ""
+        }
+      ]
+    },
+    {
       "id": "yt79jc0a",
       "title": "Review hikaru yamada and mcje: live!(2025)",
       "date": "2025-03-07",
