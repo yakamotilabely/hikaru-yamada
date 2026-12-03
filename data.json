@@ -1657,7 +1657,20 @@
       "attachments": []
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "id": "pgyo9f8n",
+      "title": "test",
+      "date": "",
+      "outlet": "",
+      "url": "https://qjweb.jp/column/5303/",
+      "body": {
+        "ja": "news欄に書くためのtest",
+        "en": ""
+      },
+      "attachments": []
+    }
+  ],
   "blog": [
     {
       "id": "v2p2f7dl",
