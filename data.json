@@ -19,6 +19,23 @@
   },
   "releases": [
     {
+      "id": "0sxwajbi",
+      "title": "test mediafire beats vol.2",
+      "artist": "hikaru yamada",
+      "year": "2026",
+      "releaseDate": "2026",
+      "label": "",
+      "format": "",
+      "category": "leader",
+      "url": "",
+      "notes": {
+        "en": "",
+        "ja": ""
+      },
+      "cover": "assets/cover-mx6t5s88-fmyduw4r.jpg",
+      "attachments": []
+    },
+    {
       "id": "release-001",
       "title": "Interruption",
       "artist": "Yoichi Hirai Group, Eiichi Hayashi",
