@@ -1568,7 +1568,13 @@
         "ja": "サンプリング・ポップとジャズを横断する音楽プロジェクト。"
       },
       "url": "https://hikaru-yamada-librarians.bandcamp.com/",
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/media/image-mx7mle6d-qq1no1t3.jpg",
+          "caption": ""
+        }
+      ]
     }
   ],
   "live": [
