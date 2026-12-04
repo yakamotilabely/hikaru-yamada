@@ -22,8 +22,42 @@ const displayCaption = item => {
   if (raw === source || raw === decoded || isFilename.test(raw)) return '';
   return raw;
 };
-const videoEmbed = s => {try {const u=new URL(s);if(u.protocol!=='https:')return '';let id='';if(['youtube.com','www.youtube.com','m.youtube.com'].includes(u.hostname)&&u.pathname==='/watch')id=u.searchParams.get('v')||'';if(u.hostname==='youtu.be')id=u.pathname.slice(1);if(!/^[A-Za-z0-9_-]{11}$/.test(id))return '';return `https://www.youtube-nocookie.com/embed/${id}`;}catch{return '';}};
-function renderAttachments(items){if(!Array.isArray(items)||!items.length)return '';return `<div class="attachments">${items.map(item=>{const src=mediaSrc(item?.src),kind=item?.type,caption=e(displayCaption(item));if(!src)return '';if(kind==='image')return `<figure><img loading="lazy" src="${e(src)}" alt="${caption}">${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='audio')return `<figure><audio controls preload="none" src="${e(src)}">Audio unavailable.</audio>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='video')return `<figure><video controls preload="none" playsinline src="${e(src)}">Video unavailable.</video>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;if(kind==='youtube'){const embed=videoEmbed(src);return embed?`<figure><iframe loading="lazy" src="${e(embed)}" title="${caption||'YouTube video'}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`:'';}return '';}).join('')}</div>`;}
+const videoEmbed = s => {try {
+  const u = new URL(String(s||'').trim());
+  if(u.protocol!=='https:') return '';
+  const host=u.hostname.toLowerCase();
+  let id='';
+  if(host==='youtu.be') id=u.pathname.split('/')[1]||'';
+  else if(['youtube.com','www.youtube.com','m.youtube.com','music.youtube.com','youtube-nocookie.com','www.youtube-nocookie.com'].includes(host)) {
+    if(u.pathname==='/watch') id=u.searchParams.get('v')||'';
+    else if(/^\/(shorts|live|embed|v)\//.test(u.pathname)) id=u.pathname.split('/')[2]||'';
+  }
+  return /^[A-Za-z0-9_-]{11}$/.test(id)?`https://www.youtube-nocookie.com/embed/${id}`:'';
+}catch{return '';}};
+function renderAttachments(items){
+  if(!Array.isArray(items)||!items.length)return '';
+  const rendered=items.map(item=>{
+    const src=mediaSrc(item?.src), kind=item?.type, rawCaption=displayCaption(item), caption=e(rawCaption);
+    if(!src)return '';
+    if(kind==='link') return `<div class="attachment-external-link">${link(src,rawCaption||t('Details','詳細'))}</div>`;
+    if(kind==='image')return `<figure><img loading="lazy" src="${e(src)}" alt="${caption}">${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;
+    if(kind==='audio')return `<figure><audio controls preload="none" src="${e(src)}">Audio unavailable.</audio>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;
+    if(kind==='video'&&videoEmbed(src))return `<figure><iframe loading="lazy" src="${e(videoEmbed(src))}" title="${caption||'YouTube video'}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;
+    if(kind==='video')return `<figure><video controls preload="none" playsinline src="${e(src)}">Video unavailable.</video>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`;
+    if(kind==='youtube'){const embed=videoEmbed(src);return embed?`<figure><iframe loading="lazy" src="${e(embed)}" title="${caption||'YouTube video'}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>${caption?`<figcaption>${caption}</figcaption>`:''}</figure>`:'';}
+    return '';
+  }).filter(Boolean);
+  return rendered.length?`<div class="attachments">${rendered.join('')}</div>`:'';
+}
+// A YouTube link entered as the item's main URL is also an inline video.
+// Avoid duplicating it when the same video is already in attachments.
+function renderLinkedAttachments(entry){
+  const items=Array.isArray(entry?.attachments)?entry.attachments:[];
+  const embed=videoEmbed(entry?.url);
+  const included=embed && items.some(a=>['youtube','video'].includes(a?.type)&&videoEmbed(a?.src)===embed);
+  return renderAttachments(embed&&!included?[...items,{type:'youtube',src:entry.url,caption:''}]:items);
+}
+
 const image = s => {if(!s)return 'assets/cover-placeholder.svg'; if(/^assets\/[\w./-]+$/.test(s))return s; return url(s) || 'assets/cover-placeholder.svg';};
 const localized = v => typeof v === 'object' && v !== null ? (v[lang] || v.en || v.ja || '') : (v || '');
 const link = (u,label) => url(u) ? `<a href="${e(url(u))}" target="_blank" rel="noopener noreferrer">${e(label)}</a>` : '';
@@ -65,7 +99,7 @@ function render(){
     const labels={media:t('Media / Press','メディア掲載・出演'),news:t('News','ニュース'),blog:t('Blog','ブログ')};
     const all=data[page]||[];
     const list=all.slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
-    const renderPost=x=>`<article class="project" id="post-${all.indexOf(x)}"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${(page==='media'||page==='blog')?link(x.url,t('Details','詳細')):''}${renderAttachments(x.attachments)}</article>`;
+    const renderPost=x=>`<article class="project" id="post-${all.indexOf(x)}"><h3>${e(x.title)}</h3><p class="meta">${e([x.date,x.outlet].filter(Boolean).join(' · '))}</p>${localized(x.body)?e(localized(x.body)).split(/\n\n+/).map(v=>`<p>${v.replace(/\n/g,'<br>')}</p>`).join(''):''}${link(x.url,t('Details','詳細'))}${renderLinkedAttachments(x)}</article>`;
     if(page==='blog'){
       // Render ONLY the selected month: older posts (and their attachments) stay out of the DOM.
       const dated=list.filter(x=>/^\d{4}-\d{2}/.test(String(x.date||'')));
@@ -108,10 +142,10 @@ function render(){
     const results=items.sort((a,b)=>String(b.date).localeCompare(String(a.date)));
     c.innerHTML=`<h2>${t('Search','サイト内検索')}</h2><form class="search-form" id="search-form" action="search.html" method="get"><label for="site-query">${t('Search the website','サイト全体を検索')}</label><div><input id="site-query" name="q" type="search" value="${e(q)}" maxlength="120" placeholder="${t('Keyword','キーワード')}" required><button type="submit">${t('Search','検索')}</button></div></form>${q?`<p class="archive-count">${results.length} ${t('results for','件の検索結果：')} “${e(q)}”</p>${results.map(x=>`<article class="search-result"><p class="meta">${e(x.heading)}${x.date?' · '+e(x.date):''}</p><h3><a href="${e(x.href)}">${e(x.title)}</a></h3></article>`).join('')||`<p class="muted">${t('No matches found.','一致する項目がありません。')}</p>`}`:`<p class="muted">${t('Enter a keyword to search releases, live dates, articles and more.','作品・ライブ・記事などを横断検索できます。')}</p>`}`;
   } else if(page==='projects'){
-    c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}${renderAttachments(x.attachments)}</section>`).join('')}`;
+    c.innerHTML=`<h2>${t('Projects','プロジェクト')}</h2>${(data.projects||[]).map(x=>`<section class="project"><h3>${e(x.name)}</h3><p>${e(localized(x.description))}</p>${link(x.url,t('Website','ウェブサイト'))}${renderLinkedAttachments(x)}</section>`).join('')}`;
   } else if(page==='live'||page==='pastLive'){
     const live=(data[page]||[]).map((item,index)=>({item,index})).sort((a,b)=>String(b.item.date||'').localeCompare(String(a.item.date||''))||a.index-b.index);
-    const performance=({item:x,index})=>`<article class="project live-entry" id="event-${index}"><h3>${e(x.date||'')} — ${e(x.title||'')}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${x.performers?`<p class="live-performers">${e(x.performers).replace(/\n/g,'<br>')}</p>`:''}${link(x.url,t('Details','詳細'))}${renderAttachments(x.attachments)}</article>`;
+    const performance=({item:x,index})=>`<article class="project live-entry" id="event-${index}"><h3>${e(x.date||'')} — ${e(x.title||'')}</h3><p>${e(x.venue||'')}${x.city?' · '+e(x.city):''}</p>${x.performers?`<p class="live-performers">${e(x.performers).replace(/\n/g,'<br>')}</p>`:''}${link(x.url,t('Details','詳細'))}${renderLinkedAttachments(x)}</article>`;
     const heading=`<h2>${page==='pastLive'?t('Past Live','過去のライブ'):t('Live','ライブ')}</h2>`;
     if(page==='live'){
       c.innerHTML=heading+(live.length?live.map(performance).join(''):`<p>${t('No performances currently listed.','現在掲載中の公演情報はありません。')}</p>`);
