@@ -1674,7 +1674,13 @@
         "ja": "news欄に書くためのtest",
         "en": ""
       },
-      "attachments": []
+      "attachments": [
+        {
+          "type": "image",
+          "src": "https://qjweb.jp/column/5303/",
+          "caption": ""
+        }
+      ]
     }
   ],
   "blog": [
