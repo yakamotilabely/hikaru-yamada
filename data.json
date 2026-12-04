@@ -1579,23 +1579,6 @@
   ],
   "live": [
     {
-      "id": "sjga9oo1",
-      "title": "Improvisers Machine Orchestra",
-      "date": "2026-12-06",
-      "venue": "御茶ノ水RITTOR BASE",
-      "city": "",
-      "performers": "【出演（順）】\n・横川理彦（vln）\n・MIYA（modfl）\n・JUN（modular synth）\n・カニササレアヤコ（笙）（昼のみ）\n・山田光（sax）（夜のみ）\n・糸永衣里（vla）\n・阿部真武（bass）\n・荒井康太（dr）\n・田中教順（dr）\n・池宮ユンタ（perc）\n昼＝カニササレアヤコ ／ 夜＝山田光、他は通",
-      "status": "",
-      "url": "https://imo-1.peatix.com/",
-      "attachments": [
-        {
-          "type": "image",
-          "src": "assets/media/image-mx1sj0gw-z90g4cfg.jpg",
-          "caption": "IMG_0039.jpeg"
-        }
-      ]
-    },
-    {
       "id": "archive-2026-12-11",
       "title": "Currents",
       "date": "2026-12-11",
@@ -1746,6 +1729,23 @@
     }
   ],
   "pastLive": [
+    {
+      "id": "sjga9oo1",
+      "title": "Improvisers Machine Orchestra",
+      "date": "2026-12-06",
+      "venue": "御茶ノ水RITTOR BASE",
+      "city": "",
+      "performers": "【出演（順）】\n・横川理彦（vln）\n・MIYA（modfl）\n・JUN（modular synth）\n・カニササレアヤコ（笙）（昼のみ）\n・山田光（sax）（夜のみ）\n・糸永衣里（vla）\n・阿部真武（bass）\n・荒井康太（dr）\n・田中教順（dr）\n・池宮ユンタ（perc）\n昼＝カニササレアヤコ ／ 夜＝山田光、他は通",
+      "status": "",
+      "url": "https://imo-1.peatix.com/",
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/media/image-mx1sj0gw-z90g4cfg.jpg",
+          "caption": "IMG_0039.jpeg"
+        }
+      ]
+    },
     {
       "id": "archive-2026-07-18",
       "date": "2026-07-18",
