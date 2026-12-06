@@ -19,23 +19,6 @@
   },
   "releases": [
     {
-      "id": "0sxwajbi",
-      "title": "test mediafire beats vol.2",
-      "artist": "hikaru yamada",
-      "year": "2026",
-      "releaseDate": "2026",
-      "label": "",
-      "format": "",
-      "category": "leader",
-      "url": "",
-      "notes": {
-        "en": "",
-        "ja": ""
-      },
-      "cover": "assets/cover-mx6t5s88-fmyduw4r.jpg",
-      "attachments": []
-    },
-    {
       "id": "release-001",
       "title": "Interruption",
       "artist": "Yoichi Hirai Group, Eiichi Hayashi",
@@ -1579,23 +1562,6 @@
   ],
   "live": [
     {
-      "id": "sjga9oo1",
-      "title": "Improvisers Machine Orchestra",
-      "date": "2026-12-06",
-      "venue": "御茶ノ水RITTOR BASE",
-      "city": "",
-      "performers": "【出演（順）】\n・横川理彦（vln）\n・MIYA（modfl）\n・JUN（modular synth）\n・カニササレアヤコ（笙）（昼のみ）\n・山田光（sax）（夜のみ）\n・糸永衣里（vla）\n・阿部真武（bass）\n・荒井康太（dr）\n・田中教順（dr）\n・池宮ユンタ（perc）\n昼＝カニササレアヤコ ／ 夜＝山田光、他は通",
-      "status": "",
-      "url": "https://imo-1.peatix.com/",
-      "attachments": [
-        {
-          "type": "image",
-          "src": "assets/media/image-mx1sj0gw-z90g4cfg.jpg",
-          "caption": "IMG_0039.jpeg"
-        }
-      ]
-    },
-    {
       "id": "archive-2026-12-11",
       "title": "Currents",
       "date": "2026-12-11",
@@ -1614,24 +1580,6 @@
     }
   ],
   "media": [
-    {
-      "id": "vaw9e84m",
-      "title": "test",
-      "date": "2026-12-04",
-      "outlet": "ele-king",
-      "url": "https://www.ele-king.net/news/007326/",
-      "body": {
-        "ja": "",
-        "en": ""
-      },
-      "attachments": [
-        {
-          "type": "image",
-          "src": "assets/media/image-mx7lmx5q-68yptp5p.jpg",
-          "caption": ""
-        }
-      ]
-    },
     {
       "id": "yt79jc0a",
       "title": "Review hikaru yamada and mcje: live!(2025)",
@@ -1663,26 +1611,7 @@
       "attachments": []
     }
   ],
-  "news": [
-    {
-      "id": "pgyo9f8n",
-      "title": "test",
-      "date": "",
-      "outlet": "",
-      "url": "https://qjweb.jp/column/5303/",
-      "body": {
-        "ja": "news欄に書くためのtest",
-        "en": ""
-      },
-      "attachments": [
-        {
-          "type": "image",
-          "src": "https://qjweb.jp/column/5303/",
-          "caption": ""
-        }
-      ]
-    }
-  ],
+  "news": [],
   "blog": [
     {
       "id": "v2p2f7dl",
@@ -1746,6 +1675,23 @@
     }
   ],
   "pastLive": [
+    {
+      "id": "sjga9oo1",
+      "title": "Improvisers Machine Orchestra",
+      "date": "2026-12-06",
+      "venue": "御茶ノ水RITTOR BASE",
+      "city": "",
+      "performers": "【出演（順）】\n・横川理彦（vln）\n・MIYA（modfl）\n・JUN（modular synth）\n・カニササレアヤコ（笙）（昼のみ）\n・山田光（sax）（夜のみ）\n・糸永衣里（vla）\n・阿部真武（bass）\n・荒井康太（dr）\n・田中教順（dr）\n・池宮ユンタ（perc）\n昼＝カニササレアヤコ ／ 夜＝山田光、他は通",
+      "status": "",
+      "url": "https://imo-1.peatix.com/",
+      "attachments": [
+        {
+          "type": "image",
+          "src": "assets/media/image-mx1sj0gw-z90g4cfg.jpg",
+          "caption": "IMG_0039.jpeg"
+        }
+      ]
+    },
     {
       "id": "archive-2026-07-18",
       "date": "2026-07-18",
